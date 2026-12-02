@@ -1,3 +1,4 @@
+/* Source of truth. ops/build-chencharu.py inlines this file into every page. */
 @font-face{font-family:"Hanken Grotesk";font-style:normal;font-weight:100 900;font-display:optional;src:url(/assets/fonts/hanken-grotesk-var.woff2) format("woff2")}
 /* optional: a late swap rewraps the heading because its max-width is in ch. These fallbacks are size-adjusted to Hanken (em 1000, ascent 1000, descent 303) so the first paint is already close. size-adjust is Hanken's advance divided by the fallback's, for "Chencharu Central Residences 000000" at weight 400. */
 @font-face{font-family:"Hanken Grotesk Fallback";font-style:normal;font-weight:100 900;src:local("Arial"),local("Arimo"),local("Liberation Sans");size-adjust:99.49%;ascent-override:100.51%;descent-override:30.46%;line-gap-override:0%}
