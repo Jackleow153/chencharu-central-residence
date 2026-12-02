@@ -44,6 +44,13 @@
   status = 404
   force = true
 
+# indexnow-urls.json is written by ops/build-chencharu.py for the IndexNow ping (read from disk); not for the public (approved by Jack 2026-12-02).
+[[redirects]]
+  from = "/indexnow-urls.json"
+  to = "/404.html"
+  status = 404
+  force = true
+
 [[redirects]]
   from = "https://www.chencharuyishun.sg/*"
   to = "https://chencharuyishun.sg/:splat"
