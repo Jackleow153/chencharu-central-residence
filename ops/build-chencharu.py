@@ -6,7 +6,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]   # repo root; this script lives in ops/ (never served)
 HOST = "https://chencharuyishun.sg"
-CSS_V = "0"
 UPDATED = "2026-11-18"          # facts last checked (byline); change only after re-verifying
 PUBLISHED = "2026-11-18"
 # dateModified / sitemap lastmod per page: bump only when that page's content materially changes (CLAUDE.md section 6)
@@ -57,7 +56,7 @@ MORE = [
     ("/news/", "Updates"),
 ]
 
-LOGO = '''<svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M8 22V14M14 22V10M20 22V13" stroke="#F4F1EB" stroke-width="2.2" stroke-linecap="round"/><rect x="7" y="23" width="18" height="3" rx="1" fill="#8C6A3D"/></svg>'''
+LOGO = '''<svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M8 22V14M14 22V10M20 22V13" stroke="#F4F1EB" stroke-width="2.2" stroke-linecap="round"/><rect x="7" y="23" width="18" height="3" rx="1" fill="#8C6A3D"/></svg>'''
 
 
 def form(name):
@@ -127,6 +126,9 @@ def head(title, desc, path, crumbs_ld, body=""):
     if faqs:
         graph.append({"@type": "FAQPage", "@id": url + "#faq", "mainEntity": faqs})
     ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False).replace("</", "<\\/")
+    css = (ROOT / "assets" / "site.css").read_text(encoding="utf-8")
+    if "</" in css:
+        raise SystemExit("assets/site.css contains '</', which would break the inlined style")
     return f'''<!doctype html>
 <html lang="en-SG">
 <head>
@@ -157,7 +159,7 @@ def head(title, desc, path, crumbs_ld, body=""):
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/hanken-grotesk-var.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v={CSS_V}">
+<style>{css}</style>
 <script type="application/ld+json">{ld}</script>
 </head>
 '''
@@ -361,9 +363,6 @@ def main():
         ("/404.html", "Page not found | Chencharu Central Residences Guide", "This page does not exist on the Chencharu Central Residences guide.",
          "Not found", '<div class="phead"><div class="read"><p class="eyebrow">404</p><h1>This page does not exist.</h1><p class="lede">Try the <a href="/">overview</a>, the <a href="/price/">price page</a> or the <a href="/facts/">fact ledger</a>.</p></div></div>', ""),
     ]
-    import hashlib
-    global CSS_V
-    CSS_V = hashlib.sha1((ROOT / "assets" / "site.css").read_bytes()).hexdigest()[:8]
     written = []
     for path, title, desc, crumb, body, current in pages:
         written.append(write_page(path, title, desc, crumb, body, current))

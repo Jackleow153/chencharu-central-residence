@@ -1,5 +1,11 @@
-@font-face{font-family:"Hanken Grotesk";font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/hanken-grotesk-var.woff2) format("woff2")}
-:root{--bg:#F4F1EB;--bg2:#E8E2D8;--ink:#1A1814;--ink2:#3E3933;--muted:#6F685F;--line:#DDD4C8;--card:#FBFAF7;--btn:#1A1814;--btn-ink:#F4F1EB;--navy:#1F1C18;--navy2:#2C2823;--navy3:#3A342E;--navy-line:#524C44;--on-navy:#F4F1EB;--on-navy2:#C9C1B6;--gold:#8C6A3D;--gold-soft:#F3EBDD;--focus:#1A1814;--nsl:#B23B32;--ok:#2C5C45;--ok-bg:#E6EFE9;--rep:#8A5A28;--rep-bg:#F6EBD9;--est:#5C564E;--est-bg:#EDE8E0;--neg:#8C3A3A;--neg-bg:#F6E6E4;--shadow:0 1px 2px rgba(26,24,20,.05),0 18px 40px rgba(26,24,20,.06);--font:"Hanken Grotesk",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--h1:clamp(2.6rem,6.4vw,5.1rem);--h1s:clamp(2.1rem,4.6vw,3.4rem);--h2:clamp(1.75rem,3.4vw,2.7rem);--h3:clamp(1.2rem,2vw,1.45rem);--lede:clamp(1.1rem,1.5vw,1.3rem);--wrap:1120px;--read:740px;--r:14px;--gut:max(20px,env(safe-area-inset-left,0px));--gutr:max(20px,env(safe-area-inset-right,0px))}
+/* Source of truth. ops/build-chencharu.py inlines this file into every page. */
+@font-face{font-family:"Hanken Grotesk";font-style:normal;font-weight:100 900;font-display:optional;src:url(/assets/fonts/hanken-grotesk-var.woff2) format("woff2")}
+/* optional: a late swap rewraps the heading because its max-width is in ch. These fallbacks are size-adjusted to Hanken (em 1000, ascent 1000, descent 303) so the first paint is already close. size-adjust is Hanken's advance divided by the fallback's, for "Chencharu Central Residences 000000" at weight 400. */
+@font-face{font-family:"Hanken Grotesk Fallback";font-style:normal;font-weight:100 900;src:local("Arial"),local("Arimo"),local("Liberation Sans");size-adjust:99.49%;ascent-override:100.51%;descent-override:30.46%;line-gap-override:0%}
+@font-face{font-family:"Hanken Grotesk Fallback";font-style:normal;font-weight:100 900;src:local("Roboto");size-adjust:101.26%;ascent-override:98.76%;descent-override:29.92%;line-gap-override:0%}
+@font-face{font-family:"Hanken Grotesk Fallback";font-style:normal;font-weight:100 900;src:local("Noto Sans");size-adjust:96.87%;ascent-override:103.23%;descent-override:31.28%;line-gap-override:0%}
+@font-face{font-family:"Hanken Grotesk Fallback";font-style:normal;font-weight:100 900;src:local("DejaVu Sans");size-adjust:89.28%;ascent-override:112%;descent-override:33.94%;line-gap-override:0%}
+:root{--bg:#F4F1EB;--bg2:#E8E2D8;--ink:#1A1814;--ink2:#3E3933;--muted:#6F685F;--line:#DDD4C8;--card:#FBFAF7;--btn:#1A1814;--btn-ink:#F4F1EB;--navy:#1F1C18;--navy2:#2C2823;--navy3:#3A342E;--navy-line:#524C44;--on-navy:#F4F1EB;--on-navy2:#C9C1B6;--gold:#8C6A3D;--gold-soft:#F3EBDD;--focus:#1A1814;--nsl:#B23B32;--ok:#2C5C45;--ok-bg:#E6EFE9;--rep:#8A5A28;--rep-bg:#F6EBD9;--est:#5C564E;--est-bg:#EDE8E0;--neg:#8C3A3A;--neg-bg:#F6E6E4;--shadow:0 1px 2px rgba(26,24,20,.05),0 18px 40px rgba(26,24,20,.06);--font:"Hanken Grotesk","Hanken Grotesk Fallback",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--h1:clamp(2.6rem,6.4vw,5.1rem);--h1s:clamp(2.1rem,4.6vw,3.4rem);--h2:clamp(1.75rem,3.4vw,2.7rem);--h3:clamp(1.2rem,2vw,1.45rem);--lede:clamp(1.1rem,1.5vw,1.3rem);--wrap:1120px;--read:740px;--r:14px;--gut:max(20px,env(safe-area-inset-left,0px));--gutr:max(20px,env(safe-area-inset-right,0px))}
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-padding-top:84px}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased}
@@ -8,7 +14,7 @@ a{color:inherit;text-underline-offset:.18em}
 :focus-visible{outline:2px solid var(--focus);outline-offset:3px}
 .wrap{max-width:var(--wrap);margin:0 auto;padding-left:var(--gut);padding-right:var(--gutr)}
 .read{max-width:calc(var(--read) + 40px);margin:0 auto;padding-left:var(--gut);padding-right:var(--gutr)}
-.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:80}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:12px 14px;min-height:48px;z-index:80}
 h1,h2,h3{font-weight:500;letter-spacing:-.03em;line-height:1.08;text-wrap:balance;margin:0}
 h1{font-size:var(--h1)} h2{font-size:var(--h2)} h3{font-size:var(--h3);letter-spacing:-.02em;line-height:1.25}
 p{margin:0 0 1em} ul,ol{margin:0 0 1em;padding-left:1.15em} li{margin:.4em 0}
@@ -34,7 +40,7 @@ p{margin:0 0 1em} ul,ol{margin:0 0 1em;padding-left:1.15em} li{margin:.4em 0}
 .hdr>.wrap>.btn{margin-left:8px}
 .nav-toggle{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .menubtn,.sheet{display:none}
-.menubtn{width:44px;height:44px;border:1px solid var(--ink);border-radius:50%;place-items:center;cursor:pointer;background:var(--bg);z-index:60}
+.menubtn{width:48px;height:48px;border:1px solid var(--ink);border-radius:50%;place-items:center;cursor:pointer;background:var(--bg);z-index:60}
 .menubtn span,.menubtn span::before,.menubtn span::after{display:block;width:16px;height:2px;background:var(--ink);position:relative}
 .menubtn span::before,.menubtn span::after{content:"";position:absolute;left:0}
 .menubtn span::before{top:-6px}.menubtn span::after{top:6px}
@@ -170,3 +176,45 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:16px
 .related{padding:8px 0 48px}.related h2{font-size:1.25rem;margin:0 0 12px}.related ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}.related li{margin:0}.related a{display:block;padding:12px 16px;border:1px solid var(--line);border-radius:12px;background:#FBFAF7;color:var(--ink);text-decoration:none;font-weight:600}.related a:hover{border-color:var(--ink)}
 .keyfacts{margin-top:24px}
 .faq summary::after{margin-right:4px}
+
+/* Mobile tap targets, 48px minimum (2 Dec 2026). Hit area grows; type size and colour stay. */
+@media (max-width:980px){
+  a.logo{min-height:48px}
+  a.more{
+    display:inline-flex;align-items:center;box-sizing:border-box;
+    min-height:48px;min-width:48px;padding:0 2px;border-bottom:0;
+    background-image:linear-gradient(var(--gold),var(--gold));
+    background-repeat:no-repeat;background-size:100% 1px;
+    background-position:center calc(50% + .5em);
+  }
+  .crumbs a{display:inline-flex;align-items:center;min-height:48px;padding:0 2px}
+  .sheet a{min-height:48px;display:flex;align-items:center}
+  footer li{margin:0}
+  footer a{display:inline-flex;align-items:center;box-sizing:border-box;min-height:48px;min-width:48px;padding:0 2px}
+  /* Inline links in copy. .more, buttons, cards and related rows keep their own rules. */
+  .article a:not(.btn):not(.more),
+  .lede a, .fine a, .phead a{
+    display:inline-flex;align-items:center;box-sizing:border-box;
+    min-height:48px;min-width:48px;padding:0 2px;
+  }
+  form label:not(.consent){display:flex;align-items:flex-end;box-sizing:border-box;min-height:48px}
+}
+.consent{align-items:center;gap:0;min-height:48px;cursor:pointer}
+.consent input[type="checkbox"]{
+  appearance:none;-webkit-appearance:none;
+  width:48px;height:48px;min-width:48px;margin:0;padding:0;border:0;border-radius:10px;
+  flex:none;background-color:transparent;cursor:pointer;
+  background-repeat:no-repeat;background-position:center;background-size:22px 22px;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Crect x='1.25' y='1.25' width='19.5' height='19.5' rx='5' fill='%23FBFAF7' stroke='%231A1814' stroke-width='1.5'/%3E%3C/svg%3E");
+}
+.consent input[type="checkbox"]:checked{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Crect x='1.25' y='1.25' width='19.5' height='19.5' rx='5' fill='%231A1814'/%3E%3Cpath d='M6 11.5 9.2 14.6 16.2 7.6' fill='none' stroke='%23F4F1EB' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+.consent input[type="checkbox"]:focus{outline:2px solid var(--ink);outline-offset:-13px}
+.consent a{display:inline-flex;align-items:center;min-height:48px;padding:0 3px;margin:0 -3px}
+.qform .consent input[type="checkbox"]{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Crect x='1.25' y='1.25' width='19.5' height='19.5' rx='5' fill='%233A342E' stroke='%23F4F1EB' stroke-width='1.5'/%3E%3C/svg%3E");
+}
+.qform .consent input[type="checkbox"]:checked{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Crect x='1.25' y='1.25' width='19.5' height='19.5' rx='5' fill='%23F4F1EB'/%3E%3Cpath d='M6 11.5 9.2 14.6 16.2 7.6' fill='none' stroke='%231F1C18' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
