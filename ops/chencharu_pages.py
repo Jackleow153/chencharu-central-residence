@@ -155,7 +155,7 @@ f'''<section><h2>Stops you can count</h2>
 <li><b>NS22</b><span>Orchard, 8 stops south. {C}</span></li>
 <li><b>NS26</b><span>Raffles Place, 12 stops south. {C}</span></li>
 </ol>
-<p>The walk itself is not a surveyed distance. Gamuda’s 29 September 2025 filing says the site is within 450 metres of Khatib MRT. {C} The ebook says a fully sheltered walk of under 6 minutes. Another project site says about 330 to 350 metres. A listing has used about 460 metres. Gamuda Land’s project page, checked 25 November 2026, says “5-minutes to Khatib MRT” without saying whether that is on foot. This guide did not measure the path, and it does not turn the minutes into metres. The sheltered link is part of a project that is not built. {R}</p>
+<p>The walk itself is not a surveyed distance. Gamuda’s 29 September 2025 filing says the site is within 450 metres of Khatib MRT. {C} The ebook says a fully sheltered walk of under 6 minutes. Another project site says about 330 to 350 metres. A listing has used about 460 metres. Gamuda Land’s project page, checked 25 November 2026 (Last Verified: 02 Dec 2026), says “5-minutes to Khatib MRT” without saying whether that is on foot. This guide did not measure the path, and it does not turn the minutes into metres. The sheltered link is part of a project that is not built. {R}</p>
 </section>
 <section><h2>Khatib new launch: where this condo sits</h2>
 <p>If you are looking for a new condo near Khatib MRT, this is the private project at Chencharu Close. Gamuda’s filing puts the site within 450 metres of Khatib (NS14). {C} The launch is reported for the end of January 2027. {R} It sits over a bus interchange and a hawker centre that HDB required on the land: see <a href="/bus-interchange-hawker-centre/">the bus interchange and hawker centre</a>.</p>
@@ -248,7 +248,7 @@ f'''<section><h2>On the land sale</h2>
 <li>Hawker centre, minimum 3,500 sq m. {C}</li>
 <li>Commercial space, maximum 12,600 sq m. At least 1,000 sq m of net floor area is for a supermarket. The Business Times says this commercial component is one strata lot and cannot be subdivided. {C}</li>
 </ul>
-<p>Gamuda Land’s own project page, checked 25 November 2026, adds a BCA Green Mark Platinum Super Low Energy (SLE) rating and says the project will be designed in line with Singapore’s Green Plan 2030. {C} That is the company’s statement about a building not yet built. This guide has not found a BCA certificate for it.</p>
+<p>Gamuda Land’s own project page, checked 25 November 2026 (Last Verified: 02 Dec 2026), adds a BCA Green Mark Platinum Super Low Energy (SLE) rating and says the project will be designed in line with Singapore’s Green Plan 2030. {C} That is the company’s statement about a building not yet built. This guide has not found a BCA certificate for it.</p>
 <p>The ebook is more specific: an air-conditioned interchange, 40 stalls and about 720 seats, and a mall with shops and food directly under the homes. The stall count and the air-conditioning are Reported. The supermarket minimum is already in the land filing. {R}</p>
 </section>
 <section><h2>Club facilities named only in the ebook</h2>
@@ -372,7 +372,7 @@ f'''<section>
 <div class="tbl"><table>
 <thead><tr><th>Fact</th><th>Status</th><th>Source</th></tr></thead>
 <tbody>
-<tr><td>Project name “Chencharu Central Residences”</td><td>{R}</td><td>Marketing name in the PropNex agency ebook, 16 Nov 2026. Gamuda Land, one of the three developer groups, lists the project as “Chencharu Central” on its own website (checked 25 Nov 2026), without “Residences”. The condo’s full name is not yet confirmed by the developer, HDB or a Gamuda filing. Also used: {AKA}. “Chencharu Grand Residences” appears on an agent marketing site; the developer has not used it</td></tr>
+<tr><td>Project name “Chencharu Central Residences”</td><td>{R}</td><td>Marketing name in the PropNex agency ebook, 16 Nov 2026. Gamuda Land, one of the three developer groups, lists the project as “Chencharu Central” on its own website (checked 25 Nov 2026; Last Verified: 02 Dec 2026), without “Residences”. The condo’s full name is not yet confirmed by the developer, HDB or a Gamuda filing. Also used: {AKA}. “Chencharu Grand Residences” appears on an agent marketing site; the developer has not used it</td></tr>
 <tr><td>Tenure: 99-year leasehold</td><td>{C}</td><td>Gamuda Berhad, 29 Sep 2025; HDB’s sold-sites record</td></tr>
 <tr><td>Site awarded 26 Sep 2025 for $1,012,588,989.89 to Evia MCS, Gamuda (Singapore) and H108</td><td>{C}</td><td>HDB award note</td></tr>
 <tr><td>Site area 29,450.3 sq m; height 61 m SHD; about 875 homes, number may vary. Maximum GFA quoted as 96,008 sq m on the award note and 96,007 sq m in Gamuda’s filing</td><td>{C}</td><td>HDB award note; Gamuda Berhad, 29 Sep 2025</td></tr>
@@ -391,7 +391,7 @@ f'''<section>
 <tr><td>Showflat at Yishun Ring Road, 16 and 30 Jan 2027</td><td>{R}</td><td>One agent page, marked TBC. Not in the ebook. Other write-ups disagree</td></tr>
 <tr><td>Within 450 m of Khatib MRT</td><td>{C}</td><td>Gamuda’s prospects paragraph, 29 Sep 2025. Not a survey by this guide</td></tr>
 <tr><td>Walk under 6 minutes, fully sheltered</td><td>{R}</td><td>Ebook. Not measured for this guide</td></tr>
-<tr><td>Gamuda Land’s project page, “Chencharu Central”: up to 875 homes, 12,600 sq m commercial, “5-minutes to Khatib MRT”, integrated bus interchange, BCA Green Mark Platinum Super Low Energy (SLE) rating</td><td>{C}</td><td>gamudaland.com.my developments page, checked 25 Nov 2026. The company’s statement: it does not say whether 5 minutes is on foot, and this guide has not found a BCA certificate for the project</td></tr>
+<tr><td>Gamuda Land’s project page, “Chencharu Central”: up to 875 homes, 12,600 sq m commercial, “5-minutes to Khatib MRT”, integrated bus interchange, BCA Green Mark Platinum Super Low Energy (SLE) rating</td><td>{C}</td><td><a href="https://www.gamudaland.com.my/developments/township/chencharu-central" rel="noopener">gamudaland.com.my developments page</a>, checked 25 Nov 2026; Last Verified: 02 Dec 2026. The company’s statement: it does not say whether 5 minutes is on foot, and this guide has not found a BCA certificate for the project</td></tr>
 <tr><td>40 stalls, about 720 seats, air-conditioned interchange, facility list, P&amp;T, Tinderbox, Index Design</td><td>{R}</td><td>Ebook only</td></tr>
 <tr><td>About 70 hectares, about 10,000 homes by 2040, at least 80% public housing. Chencharu Link is a 400 m bus-only road. Bungalow at 50 Bah Soon Pah Road kept for community use in a new park</td><td>{C}</td><td>CNA, 12 Jun 2024, quoting HDB. The Business Times the same day. Gamuda repeats the 10,000 homes</td></tr>
 <tr><td>Planned educational institution and nursing home</td><td>{R}</td><td>Mothership, 12 Jun 2024, citing HDB’s release. Not in CNA’s account of the same day</td></tr>
