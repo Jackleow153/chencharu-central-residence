@@ -10,9 +10,9 @@ CSS_V = "0"
 UPDATED = "2026-11-18"          # facts last checked (byline); change only after re-verifying
 PUBLISHED = "2026-11-18"
 # dateModified / sitemap lastmod per page: bump only when that page's content materially changes (CLAUDE.md section 6)
-MODIFIED = {"/": "2026-11-25", "/price/": "2026-11-21", "/facts/": "2026-11-25", "/faq/": "2026-11-25",
-            "/location/": "2026-11-25", "/bus-interchange-hawker-centre/": "2026-11-25", "/vs-chencharu-bto/": "2026-11-25",
-            "/launch-date/": "2026-11-23", "/news/": "2026-11-25", "/facilities/": "2026-11-25",
+MODIFIED = {"/": "2026-12-02", "/price/": "2026-11-21", "/facts/": "2026-12-02", "/faq/": "2026-11-25",
+            "/location/": "2026-12-02", "/bus-interchange-hawker-centre/": "2026-11-25", "/vs-chencharu-bto/": "2026-11-25",
+            "/launch-date/": "2026-11-23", "/news/": "2026-11-25", "/facilities/": "2026-12-02",
             "/register/": "2026-11-21", "/review/": "2026-11-25",
             "/privacy/": "2026-11-22"}
 INDEXNOW_KEY = "5d0c7a91e4b24f3c8a6e2b17f9d4c380"
@@ -192,7 +192,7 @@ def footer():
 <div><h2>Decide</h2><ul><li><a href="/price/">Price</a></li><li><a href="/floor-plans/">Floor plans</a></li><li><a href="/showflat/">Showflat</a></li><li><a href="/launch-date/">Launch date</a></li><li><a href="/review/">Review</a></li></ul></div>
 <div><h2>Check</h2><ul><li><a href="/facts/">Fact ledger</a></li><li><a href="/location/">Location</a></li><li><a href="/site-plan/">Site plan</a></li><li><a href="/schools/">Schools</a></li><li><a href="/developer/">Developer</a></li></ul></div>
 <div><h2>Contact</h2><ul><li><a href="/register/">Register</a></li><li><a href="{WA}">WhatsApp</a></li><li><a href="/about/">About</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/faq/">FAQ</a></li></ul></div>
-<p class="legal">Not the developer's website and not an offer of sale. Guide prices in the PropNex agency ebook are not a developer price list. Figures are labelled Confirmed, Reported or Estimate. Last checked {UPDATED}. PropNex Realty Pte Ltd, CEA licence L3008022J. Salesperson Jack Leow (Leow Thai Chee), CEA R074023I.</p>
+<p class="legal">Not the developer's website and not an offer of sale. Guide prices in the PropNex agency ebook are not a developer price list. Figures are labelled Confirmed, Reported or Estimate. Last checked {UPDATED}; a row that was re-checked later shows its own date. PropNex Realty Pte Ltd, CEA licence L3008022J. Salesperson Jack Leow (Leow Thai Chee), CEA R074023I.</p>
 </div></footer>
 <div class="mbar"><a class="btn wa" href="{WA}">{{MBAR_LABEL}}</a><a class="call" href="tel:+6580621538" aria-label="Call Jack on {PHONE}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></a></div>
 </body></html>
@@ -288,8 +288,8 @@ HOME = f'''
 <div class="stat"><b>End Jan 2027</b><span>ebook launch window {R}</span></div>
 </div>
 <p class="trust"><span>Every figure labelled</span><span>CEA R074023I</span><span>PropNex Realty Pte Ltd</span><span>No countdown, no popup</span></p>
-<div class="tbl keyfacts"><table class="ledger"><caption>Key facts, checked {CHECKED}</caption><tbody>
-<tr><th scope="row">Name</th><td>Chencharu Central Residences, the marketing name in use. Gamuda Land, one of the developers, lists the project as “Chencharu Central” on its website (checked 25 November 2026). The full name is not yet confirmed. {R}</td></tr>
+<div class="tbl keyfacts"><table class="ledger"><caption>Key facts, checked {CHECKED}. The Gamuda Land project page in the Name row was re-checked on 2 December 2026.</caption><tbody>
+<tr><th scope="row">Name</th><td>Chencharu Central Residences, the marketing name in use. Gamuda Land, one of the developers, lists the project as “Chencharu Central” on its <a href="https://www.gamudaland.com.my/developments/township/chencharu-central" rel="noopener">website</a> (first checked 25 November 2026; Last Verified: 02 Dec 2026). The full name is not yet confirmed. {R}</td></tr>
 <tr><th scope="row">Also known as</th><td>{AKA}.</td></tr>
 <tr><th scope="row">Tenure</th><td>99-year leasehold. The lease excludes the bus interchange and hawker centre land. {C}</td></tr>
 <tr><th scope="row">Land price</th><td>$1,012,588,989.89, about $980 psf ppr, awarded by HDB on 26 September 2025. {C}</td></tr>
@@ -403,7 +403,7 @@ Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news rep
 - Lease start 24 Dec 2025 [Reported, ebook]. That day is the filing's due date for the final payment, not a receipt
 - Khatib NS14. Yishun NS13 is 1 stop. Orchard is 8 stops. Raffles Place is 12 stops, not 13 [Confirmed]
 - Walk under 6 minutes, fully sheltered, is the ebook's claim. Not measured here [Reported]
-- Gamuda Land's project page (gamudaland.com.my, checked 25 Nov 2026), titled "Chencharu Central": up to 875 residential units, 12,600 sq m of commercial space, "5-minutes to Khatib MRT" (mode not stated), an integrated bus interchange, and a BCA Green Mark Platinum Super Low Energy (SLE) rating. No BCA certificate for the project found by this guide [Confirmed as the company's statement]
+- Gamuda Land's project page (gamudaland.com.my, checked 25 Nov 2026; Last Verified: 02 Dec 2026), titled "Chencharu Central": up to 875 residential units, 12,600 sq m of commercial space, "5-minutes to Khatib MRT" (mode not stated), an integrated bus interchange, and a BCA Green Mark Platinum Super Low Energy (SLE) rating. No BCA certificate for the project found by this guide [Confirmed as the company's statement]
 - LTA, September 2026: North-South Corridor viaduct phases from 2029; tunnel from Lentor to the ECP from 2031. A 30-minute claim is not used [Confirmed]
 - Showflat address: not in the ebook [Reported]
 - Chencharu precinct: about 70 hectares, about 10,000 homes by 2040, at least 80% public housing. Chencharu Link is a 400-metre bus-only road. The bungalow at 50 Bah Soon Pah Road is to be adapted for community use in a new park [Confirmed, CNA, 12 Jun 2024, quoting HDB]
@@ -424,7 +424,7 @@ Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news rep
         if path in ("/thank-you/", "/404.html"):
             continue
         llms += f"- [{title}]({HOST}{path}): {desc}\n"
-    llms += f"\nLast checked: {UPDATED}\n"
+    llms += f"\nLast checked: {UPDATED} (Gamuda Land project page re-checked 2026-12-02)\n"
     (ROOT / "llms.txt").write_text(llms, encoding="utf-8")
     (ROOT / "llms-full.txt").write_text(llms + "\nThe HTML pages are the full text. This file is the citation index.\n", encoding="utf-8")
     (ROOT / "facts.json").write_text(
