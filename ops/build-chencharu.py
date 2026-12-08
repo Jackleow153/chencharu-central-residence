@@ -208,7 +208,7 @@ def footer():
 <div><h2>Decide</h2><ul><li><a href="/price/">Price</a></li><li><a href="/floor-plans/">Floor plans</a></li><li><a href="/showflat/">Showflat</a></li><li><a href="/launch-date/">Launch date</a></li><li><a href="/review/">Review</a></li></ul></div>
 <div><h2>Check</h2><ul><li><a href="/facts/">Fact ledger</a></li><li><a href="/location/">Location</a></li><li><a href="/site-plan/">Site plan</a></li><li><a href="/schools/">Schools</a></li><li><a href="/developer/">Developer</a></li></ul></div>
 <div><h2>Contact</h2><ul><li><a href="/register/">Register</a></li><li><a href="{WA}">WhatsApp</a></li><li><a href="/about/">About</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/faq/">FAQ</a></li></ul></div>
-<p class="legal">Not the developer's website and not an offer of sale. Guide prices in the PropNex agency ebook are not a developer price list. Figures are labelled Confirmed, Reported or Estimate. Last checked {UPDATED}. A row that was re-checked later shows its own date. PropNex Realty Pte Ltd, CEA licence L3008022J. Salesperson Jack Leow (Leow Thai Chee), CEA R074023I.</p>
+<p class="legal">Not the developer's website and not an offer of sale. Guide prices in the PropNex agency ebook are not a developer price list. Figures are labelled Confirmed, Reported or Estimate. Last checked {UPDATED}. A row with its own date was checked on that date. PropNex Realty Pte Ltd, CEA licence L3008022J. Salesperson Jack Leow (Leow Thai Chee), CEA R074023I.</p>
 </div></footer>
 <div class="mbar"><a class="btn wa" href="{WA}">{{MBAR_LABEL}}</a><a class="call" href="tel:+6580621538" aria-label="Call Jack on {PHONE}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></a></div>
 </body></html>
@@ -269,7 +269,10 @@ def write_page(path, title, desc, crumb, body, current):
     html = html.replace(WA, wa_url(path))
     mod = MODIFIED.get(path, PUBLISHED)
     html = html.replace(f'Last checked <time datetime="{UPDATED}">{CHECKED}</time>', f'Last checked <time datetime="{mod}">{human(mod)}</time>')
-    html = html.replace(f'Last checked {UPDATED}.', f'Last checked {human(mod)}.')
+    # The legal line is the facts check. Homepage dateModified is 2026-12-08 because the
+    # page layout changed; data-sources.md records no fact recheck that day.
+    legal_checked = CHECKED if path == "/" else human(mod)
+    html = html.replace(f'Last checked {UPDATED}.', f'Last checked {legal_checked}.')
     if path in ("/thank-you/", "/404.html"):
         html = html.replace('content="index,follow,max-image-preview:large"', 'content="noindex"')
     if path == "/404.html":
@@ -303,7 +306,7 @@ HOME = f'''
 <h1>Chencharu Central Residences</h1>
 <p class="value">Read the land price, the unit mix and the corrections before you treat a guide price as a price list.</p>
 <div class="btns"><a class="btn" href="#plans-form">Download Floor Plans &amp; Balance Unit Chart (when released)</a><a class="btn wa" href="{WA}">WhatsApp Jack</a></div>
-<p class="reassure">Independent guide. Not the developer. Same new-launch list price is the usual market practice. Buyers pay no agent fee on a developer sale. {R}</p>
+<p class="reassure">Independent guide. Not the developer. Same new-launch list price is the usual market practice. On a typical developer sale the developer pays the agent; treat this as market practice, not a term of this project. {R}</p>
 <p class="lede">A 99-year leasehold mixed-use site at Chencharu Close, awarded by HDB on 26 September 2025 for $1,012,588,989.89. Homes are planned above a bus interchange, a hawker centre and shops, near Khatib MRT. No developer price list was found as of 3 December 2026.</p>
 <p class="hero-follow"><a class="more" href="/price/">See the land price and guide prices</a></p>
 </div></section>
@@ -443,7 +446,8 @@ Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news rep
 - Land awarded 26 September 2025 to Evia MCS Pte Ltd, Gamuda (Singapore) Pte Ltd and H108 Pte Ltd for $1,012,588,989.89 [Confirmed]
 - Bid stated as $979.84 psf ppr on a maximum GFA of 96,007 sq m, which rounds to about $980 [Confirmed, Gamuda Berhad, 29 Sep 2025; Business Times prints about $980]. HDB's award note has also been quoted at 96,008 sq m
 - Second bid $845 million, named in a reproduction of HDB's provisional results as Phoenix Property 1 and Phoenix Property 2, and by The Business Times as Frasers Property, Mitsubishi Estate and Lum Chang. Third bid $692.4 million, Sim Lian [Confirmed on the prices, Business Times, 11 Sep 2025]
-- Site 29,450.3 sq m. Plot ratio 3.26. Height 61 m SHD. HDB estimated 875 homes and said the number may vary [Confirmed]
+- Site 29,450.3 sq m. Plot ratio 3.26. Height 61 m SHD [Confirmed]
+- About 875 homes. HDB estimated 875 and said the number may vary. Evia described about 860 apartments in September 2025 [Reported]
 - Homes minimum 74,507 sq m. Retail maximum 12,600 sq m, one strata lot, no subdivision, at least 1,000 sq m net for a supermarket. Bus interchange minimum 5,400 sq m including 400 sq m of concourse shops. Hawker centre minimum 3,500 sq m [Confirmed, Gamuda filing; single-lot rule from Business Times]
 - The 99-year lease excludes the interchange and hawker land and starts when the government is paid in full. The final 75%, $759,442,000, was due 24 Dec 2025. A receipt was not in the filing [Confirmed on the terms]
 - Land companies: Polaris Times Square Residences Pte Ltd and Times Square Mall Pte Ltd, owned 50/30/20 by Gamuda (Singapore), Evia MCS and H108. Ho Lee Group holds 30 of H108's 100 shares [Confirmed, Gamuda Berhad, 29 Sep 2025]
@@ -456,7 +460,7 @@ Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news rep
 - Lease start 24 Dec 2025 [Reported, ebook]. That day is the filing's due date for the final payment, not a receipt
 - Khatib NS14. Yishun NS13 is 1 stop. Orchard is 8 stops. Raffles Place is 12 stops, not 13 [Confirmed]
 - Walk under 6 minutes, fully sheltered, is the ebook's claim. Not measured here [Reported]
-- Gamuda Land's project page (gamudaland.com.my, checked 25 Nov 2026; Last Verified: 02 Dec 2026), titled "Chencharu Central": up to 875 residential units, 12,600 sq m of commercial space, "5-minutes to Khatib MRT" (mode not stated), an integrated bus interchange, and a BCA Green Mark Platinum Super Low Energy (SLE) rating. No BCA certificate for the project found by this guide [Confirmed as the company's statement]
+- Gamuda Land's project page (gamudaland.com.my, checked 25 Nov 2026; Last Verified: 02 Dec 2026), titled "Chencharu Central": up to 875 residential units, 12,600 sq m of commercial space, "5-minutes to Khatib MRT" (mode not stated), an integrated bus interchange, and a BCA Green Mark Platinum Super Low Energy (SLE) rating. No BCA certificate for the project found by this guide [Reported]
 - LTA, September 2026: North-South Corridor viaduct phases from 2029; tunnel from Lentor to the ECP from 2031. A 30-minute claim is not used [Confirmed]
 - Showflat address: not in the ebook [Reported]
 - Chencharu precinct: about 70 hectares, about 10,000 homes by 2040, at least 80% public housing. Chencharu Link is a 400-metre bus-only road. The bungalow at 50 Bah Soon Pah Road is to be adapted for community use in a new park [Confirmed, CNA, 12 Jun 2024, quoting HDB]
