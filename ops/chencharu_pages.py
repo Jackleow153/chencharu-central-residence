@@ -250,7 +250,7 @@ f'''<section><h2>On the land sale</h2>
 <li>Commercial space, maximum 12,600 sq m. At least 1,000 sq m of net floor area is for a supermarket. The Business Times says this commercial component is one strata lot and cannot be subdivided. {C}</li>
 </ul>
 <p>Gamuda Land’s own project page, checked 25 November 2026 (Last Verified: 02 Dec 2026), adds a BCA Green Mark Platinum Super Low Energy (SLE) rating and says the project will be designed in line with Singapore’s Green Plan 2030. {R} That is the company’s statement about a building not yet built. This guide has not found a BCA certificate for it.</p>
-<p>The ebook is more specific: an air-conditioned interchange, 40 stalls and about 720 seats, and a mall with shops and food directly under the homes. The stall count and the air-conditioning are Reported. The supermarket minimum is already in the land filing. {R}</p>
+<p>The ebook is more specific: an air-conditioned interchange, 40 stalls and about 720 seats, and a mall with shops and food directly under the homes. The stall count and the air-conditioning are Reported. The supermarket minimum is already in the land filing. {C}</p>
 </section>
 <section><h2>Club facilities named only in the ebook</h2>
 <p>The page is headed “The Ownership Advantage”. It is not a developer facilities schedule. {R}</p>

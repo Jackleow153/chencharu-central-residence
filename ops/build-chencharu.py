@@ -327,7 +327,7 @@ REL = {"/price/": ["/floor-plans/", "/review/", "/developer/"], "/floor-plans/":
 
 def wa_url(path):
     from urllib.parse import quote
-    ask = {"/price/": "Please WhatsApp me the price list when it's out.", "/floor-plans/": "Please send me the layouts in my budget."}.get(
+    ask = {"/price/": "Please WhatsApp me the price list when it's out.", "/floor-plans/": "Please send me the layouts in my budget when released."}.get(
         path, "I'd like the price list and floor plans when the developer releases them.")
     return "https://wa.me/6580621538?text=" + quote(f"Hi Jack, I'm on the Chencharu {WA_NAME[path]} page. {ask}", safe="")
 
@@ -349,7 +349,7 @@ def write_page(path, title, desc, crumb, body, current):
     import json
     if path not in ("/thank-you/", "/404.html"):
         assert 150 <= len(desc) <= 155, f"{path}: meta description is {len(desc)} characters; CLAUDE.md section 7 needs 150-155"
-    label = {"/price/": "WhatsApp me the price list", "/floor-plans/": "Send me layouts in my budget"}.get(path, "WhatsApp Jack")
+    label = {"/price/": "WhatsApp me the price list when released", "/floor-plans/": "Send me layouts in my budget when released"}.get(path, "WhatsApp Jack")
     body = with_glance(path, body)
     html = head(title, desc, path, json.dumps(crumbs), body) + header(current) + body + related(path) + footer().replace("{MBAR_LABEL}", label)
     html = html.replace(WA, wa_url(path))
