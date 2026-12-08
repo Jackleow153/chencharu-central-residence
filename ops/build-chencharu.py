@@ -153,7 +153,7 @@ PROJECT_LD = {
     "description": ("Reported marketing name for the condo, not yet confirmed by the developer (Gamuda Land lists the project as Chencharu Central), for the 99-year leasehold mixed-use development "
                     "at Chencharu Close, Yishun (District 27), Singapore. HDB awarded the site on 26 September 2025 to Evia MCS, "
                     "Gamuda (Singapore) and H108. Homes are planned above a bus interchange, a hawker centre and shops, within "
-                    "450 m of Khatib MRT (NS14). HDB estimated about 875 homes; the developer has not confirmed a number."),
+                    "450 m of Khatib MRT (NS14) according to Gamuda's filing. HDB estimated about 875 homes; the developer has not confirmed a number."),
     "url": HOST + "/",
     "address": {"@type": "PostalAddress", "streetAddress": "Chencharu Close", "addressLocality": "Yishun",
                 "addressRegion": "District 27", "addressCountry": "SG"},
@@ -213,14 +213,18 @@ def head(title, desc, path, crumbs_ld, body=""):
                      "addressLocality": "Singapore", "postalCode": "310480", "addressCountry": "SG"},
          "areaServed": "Singapore"},
         PROJECT_LD,
-        listing_ld(),
+    ]
+    # 404, privacy and thank-you keep the site identity and do not carry a listing.
+    if path not in PROJECT_SKIP:
+        graph.append(listing_ld())
+    graph.append(
         {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "description": desc, "inLanguage": "en-SG",
          "datePublished": PUBLISHED, "dateModified": mod, "isPartOf": {"@id": HOST + "/#website"}, "about": {"@id": HOST + "/#project"},
          "author": {"@id": HOST + "/#jack", "name": "Jack Leow"},
          "reviewedBy": {"@id": HOST + "/#jack", "name": "Jack Leow"},
          "publisher": {"@id": HOST + "/#agency", "name": "PropNex Realty Pte Ltd"},
-         "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": json.loads(crumbs_ld)}},
-    ]
+         "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": json.loads(crumbs_ld)}}
+    )
     faqs = faq_ld(body)
     if faqs:
         graph.append({"@type": "FAQPage", "@id": url + "#faq", "mainEntity": faqs})
@@ -277,11 +281,11 @@ def header(current):
 <header class="hdr"><div class="wrap">
 <a class="logo" href="/">{LOGO}Chencharu Central</a>
 <nav class="nav" aria-label="Main">{''.join(desk)}</nav>
-<a class="btn" href="/register/">Get the price list</a>
+<a class="btn" href="/register/">Price list when released</a>
 </div></header>
 <input id="nav-toggle" class="nav-toggle" type="checkbox" aria-label="Open the menu">
 <label class="menubtn" for="nav-toggle"><span></span></label>
-<nav class="sheet" aria-label="Mobile">{''.join(sheet)}<a class="btn" href="/register/">Get the price list</a><a class="btn wa" href="{WA}">WhatsApp Jack</a></nav>
+<nav class="sheet" aria-label="Mobile">{''.join(sheet)}<a class="btn" href="/register/">Price list when released</a><a class="btn wa" href="{WA}">WhatsApp Jack</a></nav>
 <main id="main">
 '''
 

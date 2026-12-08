@@ -182,6 +182,35 @@ def check_page(path):
     return errors
 
 
+def check_utility(path):
+    """404, privacy and thank-you keep the identity graph and do not carry a listing."""
+    errors = []
+    text = path.read_text(encoding="utf-8")
+    rel = str(path.relative_to(ROOT))
+    blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', text, re.S)
+    if len(blocks) != 1:
+        errors.append(f"{rel}: expected one JSON-LD script, found {len(blocks)}")
+        return errors
+    raw = blocks[0].replace("<\\/", "</")
+    try:
+        data = json.loads(raw)
+    except json.JSONDecodeError as exc:
+        errors.append(f"{rel}: JSON-LD does not parse ({exc})")
+        return errors
+    graph = data.get("@graph") or []
+    if any("RealEstateListing" in types_of(n) for n in graph):
+        errors.append(f"{rel}: utility page still has a RealEstateListing")
+    if "Key Facts at a Glance" in text:
+        errors.append(f"{rel}: utility page has a Key Facts table")
+    if not any(n.get("@id") == JACK_ID and "RealEstateAgent" in types_of(n) for n in graph):
+        errors.append(f"{rel}: Jack Leow identity schema is missing")
+    if not any(n.get("@id") == AGENCY_ID and "RealEstateAgent" in types_of(n) for n in graph):
+        errors.append(f"{rel}: PropNex identity schema is missing")
+    if "R074023I" not in raw or "L3008022J" not in raw:
+        errors.append(f"{rel}: identity schema is missing R074023I or L3008022J")
+    return errors
+
+
 def main():
     pages = project_pages()
     if not pages:
@@ -190,12 +219,15 @@ def main():
     failed = []
     for path in pages:
         failed.extend(check_page(path))
+    utility = [ROOT / rel for rel in ("404.html", "privacy/index.html", "thank-you/index.html")]
+    for path in utility:
+        failed.extend(check_utility(path))
     if failed:
         for line in failed:
             print(line)
-        print(f"{len(failed)} problem(s) on {len(pages)} project page(s).")
+        print(f"{len(failed)} problem(s) on {len(pages)} project page(s) and {len(utility)} utility page(s).")
         return 1
-    print(f"Checked {len(pages)} project page(s): JSON-LD and Key Facts table pass.")
+    print(f"Checked {len(pages)} project page(s) and {len(utility)} utility page(s): JSON-LD and Key Facts table pass.")
     return 0
 
 

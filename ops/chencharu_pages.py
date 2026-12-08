@@ -564,7 +564,7 @@ f'''<section><h2>What the land sale fixes</h2>
 </section>
 <section><h2>A Yishun integrated development: what it means day to day</h2>
 <ul>
-<li><b>Buses and food downstairs.</b> Residents will live over an interchange, a hawker centre and a supermarket, within 450 metres of Khatib MRT. {C}</li>
+<li><b>Buses and food downstairs.</b> Residents will live over an interchange, a hawker centre and a supermarket, within 450 metres of Khatib MRT, according to Gamuda's filing. {C}</li>
 <li><b>Footfall and noise.</b> An interchange and a hawker centre bring buses and crowds from the whole new estate. When floor plans are out, check which blocks face the interchange and the hawker centre.</li>
 <li><b>You are buying a home, not the podium.</b> The shops are one strata lot and the interchange and hawker land sit outside the condo’s lease. Ask the developer how the costs of the podium are shared before you buy.</li>
 <li><b>Price.</b> The land rate of about $980 psf ppr reflects these uses. The <a href="/price/">price page</a> sets out what is known.</li>
