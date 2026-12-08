@@ -30,3 +30,4 @@ targets an intent not listed here and has unique substance; otherwise strengthen
 | author | `/about/` | |
 
 Not for search: `/privacy/`, `/thank-you/` (noindex), `/404.html` (noindex).
+| new launch condo, new launch condos singapore 2027 (generic) | Out of scope | Jack, 3 Dec 2026: Goal 1 is Chencharu Central Residences and its price / launch-date / floor-plan / showflat queries. No generic hub on this domain; a real hub belongs on sellingsgproperty.com. |

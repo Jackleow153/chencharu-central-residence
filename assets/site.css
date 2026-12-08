@@ -194,3 +194,4 @@ footer .legal{grid-column:1/-1;border-top:1px solid var(--line);padding-top:16px
 #plans-form,#get-list{scroll-margin-top:12px}
 .tbl a,.ledger a{display:inline-block;padding:10px 2px;min-height:44px}
 .faq summary::after{margin-right:4px}
+.links-plain{margin:0 0 18px;padding-left:1.1em}.links-plain li{margin:0 0 6px}

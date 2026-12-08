@@ -3,17 +3,18 @@
 robots.txt, 404.html and the IndexNow key file. Run: python3 ops/build-chencharu.py, then commit the output.
 Page bodies are in ops/chencharu_pages.py. Never hand-edit the generated HTML: the next build overwrites it."""
 from pathlib import Path
+import re
 
 ROOT = Path(__file__).resolve().parents[1]   # repo root; this script lives in ops/ (never served)
 HOST = "https://chencharuyishun.sg"
 CSS_V = "0"
-UPDATED = "2026-11-18"          # facts last checked (byline); change only after re-verifying
+UPDATED = "2026-12-03"          # site-wide facts check (llms.txt, facts.json); page bylines use MODIFIED per page
 PUBLISHED = "2026-11-18"
 # dateModified / sitemap lastmod per page: bump only when that page's content materially changes (CLAUDE.md section 6)
-MODIFIED = {"/": "2026-12-08", "/price/": "2026-11-21", "/facts/": "2026-12-02", "/faq/": "2026-11-25",
+MODIFIED = {"/": "2026-12-08", "/price/": "2026-12-03", "/facts/": "2026-12-03", "/faq/": "2026-12-03",
             "/location/": "2026-12-02", "/bus-interchange-hawker-centre/": "2026-11-25", "/vs-chencharu-bto/": "2026-11-25",
-            "/launch-date/": "2026-11-23", "/news/": "2026-11-25", "/facilities/": "2026-12-02",
-            "/register/": "2026-11-21", "/review/": "2026-11-25",
+            "/launch-date/": "2026-12-03", "/news/": "2026-12-03", "/showflat/": "2026-12-03", "/facilities/": "2026-12-02",
+            "/register/": "2026-11-21", "/review/": "2026-12-06",
             "/privacy/": "2026-11-22"}
 INDEXNOW_KEY = "5d0c7a91e4b24f3c8a6e2b17f9d4c380"
 ALIASES = ["Chencharu Central", "Chencharu Close GLS", "Chencharu Close condo", "Chencharu Close Residences", "Chencharu condo",
@@ -21,7 +22,7 @@ ALIASES = ["Chencharu Central", "Chencharu Close GLS", "Chencharu Close condo", 
            "Khatib new launch condo", "Chencharu Grand Residences", "Yishun new launch 2027"]
 AKA = ", ".join(ALIASES[:-1]) + " and " + ALIASES[-1]
 GEO = (1.41522, 103.82915)   # OneMap point for Chencharu Close (road), 21 Nov 2026
-CHECKED = "18 November 2026"
+CHECKED = "3 December 2026"
 PHONE = "+65 8062 1538"
 WA = "https://wa.me/6580621538?text=Hi%20Jack%2C%20I%27d%20like%20the%20Chencharu%20Central%20Residences%20price%20list%20and%20floor%20plans%20when%20a%20developer%20list%20is%20out."
 
@@ -205,7 +206,7 @@ def footer():
 <div><h2>Decide</h2><ul><li><a href="/price/">Price</a></li><li><a href="/floor-plans/">Floor plans</a></li><li><a href="/showflat/">Showflat</a></li><li><a href="/launch-date/">Launch date</a></li><li><a href="/review/">Review</a></li></ul></div>
 <div><h2>Check</h2><ul><li><a href="/facts/">Fact ledger</a></li><li><a href="/location/">Location</a></li><li><a href="/site-plan/">Site plan</a></li><li><a href="/schools/">Schools</a></li><li><a href="/developer/">Developer</a></li></ul></div>
 <div><h2>Contact</h2><ul><li><a href="/register/">Register</a></li><li><a href="{WA}">WhatsApp</a></li><li><a href="/about/">About</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/faq/">FAQ</a></li></ul></div>
-<p class="legal">Not the developer's website and not an offer of sale. Guide prices in the PropNex agency ebook are not a developer price list. Figures are labelled Confirmed, Reported or Estimate. Last checked {UPDATED}; a row that was re-checked later shows its own date. PropNex Realty Pte Ltd, CEA licence L3008022J. Salesperson Jack Leow (Leow Thai Chee), CEA R074023I.</p>
+<p class="legal">Not the developer's website and not an offer of sale. Guide prices in the PropNex agency ebook are not a developer price list. Figures are labelled Confirmed, Reported or Estimate. Last checked {UPDATED}. A row that was re-checked later shows its own date. PropNex Realty Pte Ltd, CEA licence L3008022J. Salesperson Jack Leow (Leow Thai Chee), CEA R074023I.</p>
 </div></footer>
 <div class="mbar"><a class="btn wa" href="{WA}">{{MBAR_LABEL}}</a><a class="call" href="tel:+6580621538" aria-label="Call Jack on {PHONE}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></a></div>
 </body></html>
@@ -264,6 +265,9 @@ def write_page(path, title, desc, crumb, body, current):
     label = {"/price/": "WhatsApp me the price list", "/floor-plans/": "Send me layouts in my budget"}.get(path, "WhatsApp Jack")
     html = head(title, desc, path, json.dumps(crumbs), body) + header(current) + body + related(path) + footer().replace("{MBAR_LABEL}", label)
     html = html.replace(WA, wa_url(path))
+    mod = MODIFIED.get(path, PUBLISHED)
+    html = html.replace(f'Last checked <time datetime="{UPDATED}">{CHECKED}</time>', f'Last checked <time datetime="{mod}">{human(mod)}</time>')
+    html = html.replace(f'Last checked {UPDATED}.', f'Last checked {human(mod)}.')
     if path in ("/thank-you/", "/404.html"):
         html = html.replace('content="index,follow,max-image-preview:large"', 'content="noindex"')
     if path == "/404.html":
@@ -274,6 +278,12 @@ def write_page(path, title, desc, crumb, body, current):
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(html, encoding="utf-8")
     return dest
+
+
+def human(iso):
+    import datetime
+    d = datetime.date.fromisoformat(iso)
+    return f"{d.day} {d.strftime('%B')} {d.year}"
 
 
 def legend():
@@ -292,7 +302,7 @@ HOME = f'''
 <p class="value">Read the land price, the unit mix and the corrections before you treat a guide price as a price list.</p>
 <div class="btns"><a class="btn" href="#plans-form">Download Floor Plans &amp; Balance Unit Chart (when released)</a><a class="btn wa" href="{WA}">WhatsApp Jack</a></div>
 <p class="reassure">Independent guide. Not the developer. Same new-launch list price is the usual market practice. Buyers pay no agent fee on a developer sale. {R}</p>
-<p class="lede">A 99-year leasehold mixed-use site at Chencharu Close, awarded by HDB on 26 September 2025 for $1,012,588,989.89. Homes are planned above a bus interchange, a hawker centre and shops, near Khatib MRT. No developer price list was found as of 18 November 2026.</p>
+<p class="lede">A 99-year leasehold mixed-use site at Chencharu Close, awarded by HDB on 26 September 2025 for $1,012,588,989.89. Homes are planned above a bus interchange, a hawker centre and shops, near Khatib MRT. No developer price list was found as of 3 December 2026.</p>
 <p class="hero-follow"><a class="more" href="/price/">See the land price and guide prices</a></p>
 </div></section>
 <div class="wrap"><div class="stats">
@@ -301,7 +311,7 @@ HOME = f'''
 <div class="stat"><b>NS14</b><span>Khatib, one stop to Yishun {C}</span></div>
 <div class="stat"><b>End Jan 2027</b><span>ebook launch window {R}</span></div>
 </div>
-<p class="trust"><span>Every figure labelled</span><span>CEA R074023I</span><span>PropNex Realty Pte Ltd</span><span>No countdown, no popup</span></p>
+<p class="trust"><span>Every figure labelled</span><span><a href="https://eservices.cea.gov.sg/aceas/public-register/" rel="noopener">CEA R074023I</a></span><span>PropNex Realty Pte Ltd</span><span>No countdown, no popup</span></p>
 <div class="tbl keyfacts"><table class="ledger"><caption>Key facts, checked {CHECKED}. The Gamuda Land project page in the Name row was re-checked on 2 December 2026.</caption><tbody>
 <tr><th scope="row">Name</th><td>Chencharu Central Residences, the marketing name in use. Gamuda Land, one of the developers, lists the project as “Chencharu Central” on its <a href="https://www.gamudaland.com.my/developments/township/chencharu-central" rel="noopener">website</a> (first checked 25 November 2026; Last Verified: 02 Dec 2026). The full name is not yet confirmed. {R}</td></tr>
 <tr><th scope="row">Also known as</th><td>{AKA}.</td></tr>
@@ -311,8 +321,8 @@ HOME = f'''
 <tr><th scope="row">Homes</th><td>About 875. HDB's estimate, which it said may vary. {R}</td></tr>
 <tr><th scope="row">Blocks</th><td>Not yet released by the developer. An agency ebook reports 11 blocks of 12 storeys. {R}</td></tr>
 <tr><th scope="row">Nearest MRT</th><td>Khatib (NS14), within 450 m according to Gamuda's filing. {C}</td></tr>
-<tr><th scope="row">Launch</th><td>End of January 2027, from an agency ebook. The Star and EdgeProp Malaysia report a first-quarter 2027 target. Not a developer date. {R}</td></tr>
-<tr><th scope="row">Completion</th><td>HDB's project completion period runs to September 2032. No TOP date published. {C}</td></tr>
+<tr><th scope="row">Launch</th><td>End of January 2027, from an agency ebook. The Star and EdgeProp Malaysia report a first-quarter 2027 target. Agent pages give a 16 January preview and a 30 January booking day. None of these is a developer date. {R}</td></tr>
+<tr><th scope="row">Completion</th><td>HDB's project completion period runs to September 2032. No TOP date published by the developer or HDB as of 3 December 2026. {C} Some agent pages list TOP in 2029 without a source. {R}</td></tr>
 </tbody></table></div></div>
 
 <section class="sec"><div class="wrap grid2">
@@ -333,13 +343,13 @@ HOME = f'''
 <div>
 <p class="eyebrow">Floor plans</p>
 <h2>Get the floor plans and balance unit chart when they are released.</h2>
-<p>No official floor plans or balance unit chart had been published as of 18 November 2026. Leave a name and a mobile number. Jack sends both if the developer releases them. Nothing is reserved.</p>
+<p>No official floor plans or balance unit chart had been published as of 3 December 2026. Leave a name and a mobile number. Jack sends both if the developer releases them. Nothing is reserved.</p>
 </div>
 <div class="formcard" id="plans-form">{short_form("plans-register")}</div>
 </div>
 <div class="cards">
 <a class="card" href="/showflat/"><b>Showflat</b><span>No confirmed gallery address. One agent page names Yishun Ring Road and marks it TBC.</span><em>Read</em></a>
-<a class="card" href="/launch-date/"><b>Launch date</b><span>Ebook: end of January 2027. Other pages disagree on 16 and 30 January.</span><em>Read</em></a>
+<a class="card" href="/launch-date/"><b>Launch date</b><span>Ebook: end of January 2027. Agent pages give 16 and 30 January; the developer has not confirmed either.</span><em>Read</em></a>
 <a class="card" href="/location/"><b>Location</b><span>Khatib NS14. Orchard is 8 stops. Raffles Place is 12, not 13.</span><em>Read</em></a>
 <a class="card" href="/site-plan/"><b>Site plan</b><span>How the GFA splits between homes, shops, the hawker centre and the interchange.</span><em>Read</em></a>
 </div></div></section>
@@ -354,19 +364,37 @@ HOME = f'''
 <tr><td>“Developer price list” from about $1.3 million</td><td>The PropNex ebook calls these guide prices, subject to change. No developer price list was found. {R}</td></tr>
 <tr><td>Exactly 875 homes</td><td>HDB’s tender estimate was 875 and it said the developer’s number may vary. In September 2025 Evia’s managing partner told The Business Times the scheme included about 860 apartments. The ebook now says 875. {R}</td></tr>
 <tr><td>Evia, Gamuda and Ho Lee as equal developers</td><td>HDB’s tenderers are Evia MCS, Gamuda (Singapore) and H108. Gamuda’s filing gives Gamuda (Singapore) 50%, Evia MCS 30% and H108 20% of the two land companies. Ho Lee Group holds 30 of H108’s 100 shares. {C}</td></tr>
-<tr><td>TOP in 2029 or 2030</td><td>HDB set a project completion period of 84 months from acceptance of the tender on 26 September 2025, which runs to September 2032. That is not a published residential TOP date. {C}</td></tr>
+<tr><td>TOP in 2029 or 2030 (one page says December 2029)</td><td>HDB set a project completion period of 84 months from acceptance of the tender on 26 September 2025, which runs to September 2032. That is not a published residential TOP date, and no developer or HDB TOP date has been published as of 3 December 2026. The 2029 pages name no source. {C}</td></tr>
 <tr><td>A measured walk of under 6 minutes, or 330–350 m</td><td>Gamuda’s filing says within 450 metres of Khatib. The ebook says under 6 minutes and fully sheltered. Another site says about 330 to 350 m. This guide did not survey the path, and it does not turn minutes into metres. {R}</td></tr>
 </tbody></table></div>
 <p><a class="more" href="/facts/">Open the fact ledger</a></p>
 </div></section>
 
-<section class="sec tint"><div class="wrap cta-grid">
+<section class="sec"><div class="wrap"><div class="sec-head"><p class="eyebrow">Check it yourself</p><h2>Primary sources behind the key facts</h2></div><ul class="links-plain"><li><a href="https://www.hdb.gov.sg/hdb-pulse/news/2025/final-tender-results-chencharu-close-sembawang-road" rel="noopener">HDB: final tender results, Chencharu Close (2025)</a></li><li><a href="https://www.hdb.gov.sg/-/media/business-partners/land-developers-and-land-users/buying-land-land-sales/sites-sold-by-hdb/Mix-Residential-Site-Sold-14-Jan-2026.pdf" rel="noopener">HDB: sites sold by HDB, award date and price</a></li><li><a href="https://gamuda.listedcompany.com/news.html/id/2580621" rel="noopener">Gamuda Berhad: Bursa announcement of the letter of award, 29 Sep 2025</a></li><li><a href="https://www.gamudaland.com.my/developments/township/chencharu-central" rel="noopener">Gamuda Land: Chencharu Central project page</a></li><li><a href="https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/9/news-releases/north-south-corridor--revised-completion-timeline-due-to-complex.html" rel="noopener">LTA: North-South Corridor revised timeline, Sep 2026</a></li><li><a href="https://eservices.cea.gov.sg/aceas/public-register/" rel="noopener">CEA Public Register: check Jack Leow, R074023I</a></li></ul><p><a class="more" href="/facts/">Every figure and its source in the fact ledger</a></p></div></section>
+
+<section class="sec tint" id="get-list"><div class="wrap cta-grid">
 <div><p class="eyebrow">Price list</p><h2>Leave a name and a mobile number.</h2>
 <p>You get the developer price list and floor plans if they are released, and a note if the January window moves. Nothing is reserved.</p>
 <p><a class="more" href="/register/">Prefer the full form</a></p></div>
-<div class="formcard" id="get-list">{form("quick-register")}</div>
+<div class="formcard">{form("quick-register")}</div>
 </div></section>
 '''
+
+def page_text(body):
+    """Plain text of a page body for llms-full.txt: headings, paragraphs, list items and table rows; labels kept as [Confirmed] etc."""
+    import html as _h
+    t = re.sub(r'<(script|style|form)\b.*?</\1>', '', body, flags=re.S)
+    t = re.sub(r'<span class="chip [cre]"[^>]*>(.*?)</span>', r' [\1]', t)
+    t = t.replace('</span><span>', ' · ')
+    t = re.sub(r'<a [^>]*href="(https?://[^"]+)"[^>]*>(.*?)</a>', r'\2 (\1)', t)
+    t = re.sub(r'<h[1-3][^>]*>', '\n\n### ', t)
+    t = re.sub(r'</t[dh]>\s*<t[dh][^>]*>', ' | ', t)
+    t = re.sub(r'<(li|tr|p|caption|summary|details|div|h[1-6]|ol|ul|table|section)\b[^>]*>', '\n', t)
+    t = re.sub(r'<[^>]+>', '', t)
+    t = _h.unescape(t)
+    t = "\n".join(re.sub(r'[ \t]+', ' ', line).strip() for line in t.splitlines())
+    return re.sub(r'\n{3,}', '\n\n', t).strip()
+
 
 # Page bodies live next to this file so the published folder stays HTML only.
 def load_pages():
@@ -378,8 +406,8 @@ def load_pages():
 
 def main():
     pages = [
-        ("/", "Chencharu Central Residences: Chencharu Close Condo at Khatib",
-         "Chencharu Close condo near Khatib MRT: Chencharu Central Residences, about 875 homes, $980 psf ppr land bid. Independent guide; no developer list yet.",
+        ("/", "Chencharu Central Residences Yishun 2027 | Chencharu Close Condo",
+         "Chencharu Central Residences, Chencharu Close condo by Khatib MRT, Yishun: about 875 homes, launch reported end Jan 2027. No developer list at 3 Dec 2026.",
          "Overview", HOME, "/"),
     ] + load_pages() + [
         ("/404.html", "Page not found | Chencharu Central Residences Guide", "This page does not exist on the Chencharu Central Residences guide.",
@@ -403,7 +431,7 @@ def main():
     (ROOT / "sitemap.xml").write_text("\n".join(sm), encoding="utf-8")
     llms = f"""# Chencharu Central Residences Guide
 
-> Independent English guide to the mixed-use project marketed as Chencharu Central Residences at Chencharu Close, Yishun, District 27. Not the developer. No developer price list as of 18 November 2026. Written by Jack Leow, CEA R074023I, PropNex Realty Pte Ltd (Licence L3008022J).
+> Independent English guide to the mixed-use project marketed as Chencharu Central Residences at Chencharu Close, Yishun, District 27. Not the developer. No developer price list as of 3 December 2026. Written by Jack Leow, CEA R074023I, PropNex Realty Pte Ltd (Licence L3008022J).
 
 Name status: "Chencharu Central Residences" is the marketing name in use. It is Reported, not yet confirmed by the developer, HDB or a Gamuda filing. Gamuda Land, one of the three developer groups, lists the project as "Chencharu Central" (no "Residences") on its developments page, checked 25 Nov 2026 [Confirmed as the company's usage].
 Also known as: {AKA}.
@@ -422,8 +450,10 @@ Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news rep
 - Land companies: Polaris Times Square Residences Pte Ltd and Times Square Mall Pte Ltd, owned 50/30/20 by Gamuda (Singapore), Evia MCS and H108. Ho Lee Group holds 30 of H108's 100 shares [Confirmed, Gamuda Berhad, 29 Sep 2025]
 - Gamuda says the site is within 450 m of Khatib MRT. This guide did not survey the walk [Confirmed as the company's statement]
 - HDB project completion period: 84 months from 26 Sep 2025, running to September 2032. This is not a published TOP date [Confirmed]
+- TOP: Some agent and portal pages list TOP in 2029, one as December 2029, without naming a source. No TOP date has been published by the developer or HDB as of 3 December 2026; HDB’s completion period for the whole project runs to September 2032. [Reported for the 2029 claim; Confirmed for the 2032 period]
+- What is the expected price of Chencharu Central Residences? No developer price list has been released as of 3 December 2026; a PropNex agency ebook (16 November 2026) gives guide prices from about $1.3 million for a 2-bedroom, $1.8 million for a 3-bedroom, $2.3 million for a 4-bedroom and $2.8 million for a 5-bedroom (Reported: agency guide, not a developer price list).
 - Marketing name, 875 homes, 11 blocks of 12 storeys, sizes 527–1,389 sq ft, guide prices from about $1.3 million (2-bedroom), $1.8 million (3-bedroom), $2.3 million (4-bedroom) and $2.8 million (5-bedroom): PropNex agency ebook file-dated 16 Nov 2026, not a developer price list [Reported]
-- Launch window end January 2027 [Reported, ebook]. Launch targeted for early 2027 / Q1 2027 [Reported, The Star 25 Mar 2026; EdgeProp Malaysia 22 Oct 2026; unattributed]. 16 Jan preview and 30 Jan booking appear on one agent page as TBC and are not adopted
+- When is Chencharu Central Residences launching? Chencharu Central Residences is reported to launch at the end of January 2027 (Reported: PropNex agency ebook, 16 November 2026), within a first-quarter 2027 target (Reported: The Star, 25 March 2026; EdgeProp Malaysia, 22 October 2026); agent pages give a 16 January preview and a 30 January booking day, which the developer has not confirmed as of 3 December 2026.
 - Lease start 24 Dec 2025 [Reported, ebook]. That day is the filing's due date for the final payment, not a receipt
 - Khatib NS14. Yishun NS13 is 1 stop. Orchard is 8 stops. Raffles Place is 12 stops, not 13 [Confirmed]
 - Walk under 6 minutes, fully sheltered, is the ebook's claim. Not measured here [Reported]
@@ -439,7 +469,7 @@ Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news rep
 - A developer price list. None was found.
 - 13 stops to Raffles Place.
 - North-South Corridor opening from 2029 with a 30-minute time cut.
-- TOP in 2029 or 2030.
+- TOP in 2029 or 2030 (agent pages, no source).
 - Any artist impression as the developer's design.
 
 ## Pages
@@ -450,9 +480,14 @@ Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news rep
         llms += f"- [{title}]({HOST}{path}): {desc}\n"
     llms += f"\nLast checked: {UPDATED} (Gamuda Land project page re-checked 2026-12-02)\n"
     (ROOT / "llms.txt").write_text(llms, encoding="utf-8")
-    (ROOT / "llms-full.txt").write_text(llms + "\nThe HTML pages are the full text. This file is the citation index.\n", encoding="utf-8")
+    full = [llms.rstrip("\n"), "", "# Full text of every page", ""]
+    for path, title, desc, crumb, body, current in pages:
+        if path in ("/thank-you/", "/404.html", "/register/", "/privacy/"):
+            continue
+        full += [f"## {title}", f"URL: {HOST}{path}", "", page_text(body), ""]
+    (ROOT / "llms-full.txt").write_text("\n".join(full) + "\n", encoding="utf-8")
     (ROOT / "facts.json").write_text(
-        '{"name":"Chencharu Central Residences","asOf":"2026-11-18","officialSite":false,'
+        '{"name":"Chencharu Central Residences","asOf":"2026-12-03","officialSite":false,'
         '"developerPriceList":false,"landPriceSgd":1012588989.89,"landRatePsfPpr":979.84,'
         '"landRateRoundedPsfPpr":980,"landRateLabel":"Confirmed",'
         '"landRateSource":"Gamuda Berhad filing 29 Sep 2025, on maximum GFA of 96007 sq m",'
