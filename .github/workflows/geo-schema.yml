@@ -1,0 +1,21 @@
+# Pull requests only. This does not start a Netlify build: the site publish
+# command is empty, and netlify.toml ignores changes under .github/.
+
+name: GEO schema
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  geo:
+    name: JSON-LD and Key Facts
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Fail if a project page lacks JSON-LD or the Key Facts table
+        run: python3 ops/check-geo.py

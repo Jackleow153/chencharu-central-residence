@@ -86,13 +86,64 @@ def short_form(name):
 </form>'''
 
 
+# Not project pages: privacy is the PDPA note; thank-you and 404 are not indexed.
+PROJECT_SKIP = {"/thank-you/", "/404.html", "/privacy/"}
+REVIEWED = "Written and reviewed by Jack Leow (CEA R074023I), PropNex Realty Pte Ltd (CEA Licence L3008022J)."
+# One string per fact, shared by the glance table, the FAQ answer and the schema value.
+# label is the chip. None means the sentence already carries its Reported label.
+KEY_FACTS = [
+    ("Name", "What is the project name?",
+     "Chencharu Central Residences is the marketing name in use. Gamuda Land, one of the developers, lists the project as Chencharu Central (first checked 25 November 2026; Last Verified: 02 Dec 2026). The full name is not yet confirmed by the developer.",
+     "r"),
+    ("Tenure", "What is the tenure?",
+     "99-year leasehold. The lease starts when the government receives the full land price, and it excludes the bus interchange and hawker centre land.",
+     "c"),
+    ("Land price", "What was the land price?",
+     "$1,012,588,989.89, about $980 psf ppr, awarded by HDB on 26 September 2025.",
+     "c"),
+    ("Homes", "How many homes?",
+     "HDB estimated 875 and said the number may vary. Evia described about 860 apartments to The Business Times in September 2025. The ebook now says 875 in 11 blocks of 12 storeys. The developer has not released block or storey counts.",
+     "r"),
+    ("Nearest MRT", "Which MRT is nearest?",
+     "Khatib (NS14), within 450 m according to Gamuda's filing.",
+     "c"),
+    ("Launch", "When is Chencharu Central Residences launching?",
+     "Chencharu Central Residences is reported to launch at the end of January 2027 (Reported: PropNex agency ebook, 16 November 2026), within a first-quarter 2027 target (Reported: The Star, 25 March 2026; EdgeProp Malaysia, 22 October 2026); agent pages give a 16 January preview and a 30 January booking day, which the developer has not confirmed as of 3 December 2026.",
+     None),
+]
+_STATUS = {"c": "Confirmed", "r": "Reported", "e": "Estimate"}
+_CHIPS = {"c": C, "r": R, "e": E}
+
+
+def fact_plain(body, label):
+    if not label:
+        return body
+    return f"{body} {_STATUS[label]}"
+
+
+def fact_cell(body, label):
+    if not label:
+        return body
+    return f"{body} {_CHIPS[label]}"
+
+
+def visible_text(fragment):
+    import html as _h
+    t = re.sub(r'<span class="chip[^"]*"[^>]*>(.*?)</span>', r'\1', fragment, flags=re.S)
+    t = re.sub(r'<[^>]+>', '', t)
+    t = _h.unescape(t)
+    return re.sub(r'\s+', ' ', t).strip()
+
+
 def faq_ld(body):
-    import re, json
+    import html as _h
     qs = []
     for q, a in re.findall(r'<details[^>]*><summary>(.*?)</summary><p>(.*?)</p></details>', body, re.S):
-        a = re.sub(r'<span class="chip[^"]*"[^>]*>.*?</span>', '', a)
-        a = re.sub(r'<[^>]+>', '', a).replace('&amp;', '&').strip()
-        qs.append({"@type": "Question", "name": re.sub(r'<[^>]+>', '', q), "acceptedAnswer": {"@type": "Answer", "text": a}})
+        a = re.sub(r'<span class="chip[^"]*"[^>]*>(.*?)</span>', r'\1', a, flags=re.S)
+        a = re.sub(r'<[^>]+>', '', a)
+        a = re.sub(r'\s+', ' ', _h.unescape(a)).strip()
+        q = re.sub(r'\s+', ' ', _h.unescape(re.sub(r'<[^>]+>', '', q))).strip()
+        qs.append({"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}})
     return qs
 
 
@@ -109,32 +160,66 @@ PROJECT_LD = {
     "geo": {"@type": "GeoCoordinates", "latitude": GEO[0], "longitude": GEO[1]},
     "containedInPlace": {"@type": "Place", "name": "Chencharu, Yishun, Singapore"},
     "additionalProperty": [
-        {"@type": "PropertyValue", "name": "Tenure", "value": "99-year leasehold (excludes the bus interchange and hawker centre land)"},
-        {"@type": "PropertyValue", "name": "Land sale", "value": "Awarded by HDB on 26 September 2025 for S$1,012,588,989.89, about S$980 psf ppr"},
+        {"@type": "PropertyValue", "name": row, "value": fact_plain(body, label)}
+        for row, _q, body, label in KEY_FACTS
+    ] + [
         {"@type": "PropertyValue", "name": "Landowners", "value": "Gamuda (Singapore) 50%, Evia MCS 30%, H108 20% (Gamuda Berhad filing, 29 September 2025)"},
-        {"@type": "PropertyValue", "name": "Nearest MRT", "value": "Khatib (NS14), North-South Line; within 450 m per Gamuda's filing"},
         {"@type": "PropertyValue", "name": "Blocks", "value": "Not yet released by the developer"},
-        {"@type": "PropertyValue", "name": "Expected launch", "value": "End of January 2027 (Reported, agency ebook); first-quarter 2027 target (Reported, The Star and EdgeProp Malaysia)"},
         {"@type": "PropertyValue", "name": "HDB project completion period", "value": "84 months from 26 September 2025, to September 2032"}],
 }
+
+
+def listing_ld():
+    """Pre-launch listing. No offers: the developer has not released a price list."""
+    node = {
+        "@type": "RealEstateListing",
+        "@id": HOST + "/#listing",
+        "name": "Chencharu Central Residences",
+        "alternateName": ALIASES,
+        "url": HOST + "/",
+        "description": ("Pre-launch project marketed as Chencharu Central Residences at Chencharu Close, Yishun (District 27). "
+                        "No developer price list has been released as of 3 December 2026. "
+                        "99-year leasehold mixed-use site awarded by HDB on 26 September 2025."),
+        "about": {"@id": HOST + "/#project"},
+        "additionalProperty": [
+            {"@type": "PropertyValue", "name": row, "value": fact_plain(body, label)}
+            for row, _q, body, label in KEY_FACTS
+        ],
+    }
+    if "offers" in node:
+        raise SystemExit("RealEstateListing must not include an offers block")
+    return node
 
 
 def head(title, desc, path, crumbs_ld, body=""):
     import json
     url = HOST + path
     mod = MODIFIED.get(path, PUBLISHED)
+    # dateModified stays on this page's checked date (MODIFIED). Do not stamp the schema edit.
+    # Jack's mobile and email stay off the graph. The agency telephone is PropNex's main line.
     graph = [
         {"@type": "WebSite", "@id": HOST + "/#website", "url": HOST + "/", "name": "Chencharu Central Residences Guide", "inLanguage": "en-SG",
-         "publisher": {"@id": HOST + "/#jack"}, "about": {"@id": HOST + "/#project"}},
-        {"@type": "Person", "@id": HOST + "/#jack", "name": "Jack Leow", "telephone": PHONE, "jobTitle": "Property agent",
-         "url": "https://sellingsgproperty.com", "sameAs": ["https://sellingsgproperty.com"],
-         "identifier": {"@type": "PropertyValue", "propertyID": "CEA Registration", "value": "R074023I"}, "worksFor": {"@id": HOST + "/#agency"}},
+         "publisher": {"@id": HOST + "/#agency"}, "about": {"@id": HOST + "/#project"}},
+        {"@type": ["Person", "RealEstateAgent"], "@id": HOST + "/#jack", "name": "Jack Leow", "alternateName": "Leow Thai Chee",
+         "jobTitle": "Property agent", "url": "https://sellingsgproperty.com", "sameAs": ["https://sellingsgproperty.com"],
+         "identifier": {"@type": "PropertyValue", "propertyID": "CEA Registration", "value": "R074023I"},
+         "worksFor": {"@id": HOST + "/#agency"}, "parentOrganization": {"@id": HOST + "/#agency"}},
         {"@type": "RealEstateAgent", "@id": HOST + "/#agency", "name": "PropNex Realty Pte Ltd",
-         "identifier": {"@type": "PropertyValue", "propertyID": "CEA Licence", "value": "L3008022J"}, "areaServed": "Singapore"},
+         "legalName": "PropNex Realty Pte. Ltd.", "telephone": "+65 6820 8000",
+         "identifier": [
+             {"@type": "PropertyValue", "propertyID": "CEA Licence", "value": "L3008022J"},
+             {"@type": "PropertyValue", "propertyID": "UEN", "value": "199903004H"}],
+         "address": {"@type": "PostalAddress", "streetAddress": "480 Lorong 6 Toa Payoh, #10-01 HDB Hub East Wing",
+                     "addressLocality": "Singapore", "postalCode": "310480", "addressCountry": "SG"},
+         "areaServed": "Singapore"},
         PROJECT_LD,
+        listing_ld(),
         {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "description": desc, "inLanguage": "en-SG",
          "datePublished": PUBLISHED, "dateModified": mod, "isPartOf": {"@id": HOST + "/#website"}, "about": {"@id": HOST + "/#project"},
-         "author": {"@id": HOST + "/#jack"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": json.loads(crumbs_ld)}},
+         "author": {"@id": HOST + "/#jack", "name": "Jack Leow"},
+         "reviewedBy": {"@id": HOST + "/#jack", "name": "Jack Leow"},
+         "publisher": {"@id": HOST + "/#agency", "name": "PropNex Realty Pte Ltd"},
+         "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": json.loads(crumbs_ld)}},
     ]
     faqs = faq_ld(body)
     if faqs:
@@ -265,6 +350,7 @@ def write_page(path, title, desc, crumb, body, current):
     if path not in ("/thank-you/", "/404.html"):
         assert 150 <= len(desc) <= 155, f"{path}: meta description is {len(desc)} characters; CLAUDE.md section 7 needs 150-155"
     label = {"/price/": "WhatsApp me the price list", "/floor-plans/": "Send me layouts in my budget"}.get(path, "WhatsApp Jack")
+    body = with_glance(path, body)
     html = head(title, desc, path, json.dumps(crumbs), body) + header(current) + body + related(path) + footer().replace("{MBAR_LABEL}", label)
     html = html.replace(WA, wa_url(path))
     mod = MODIFIED.get(path, PUBLISHED)
@@ -299,6 +385,49 @@ def byline():
     return f'<p class="byline"><span>By <b>Jack Leow</b>, CEA R074023I</span><span>Last checked <time datetime="{UPDATED}">{CHECKED}</time></span></p>'
 
 
+def _assert_key_facts():
+    if len(KEY_FACTS) > 6:
+        raise SystemExit("Key Facts table is limited to 6 rows")
+    for row, _q, body, label in KEY_FACTS:
+        if visible_text(fact_cell(body, label)) != fact_plain(body, label):
+            raise SystemExit(f"key fact wording drifted: {row}")
+
+
+def reviewed_line():
+    return f'<p class="byline">{REVIEWED}</p>\n'
+
+
+def key_facts_table():
+    _assert_key_facts()
+    rows = "".join(
+        f'<tr><th scope="row">{row}</th><td>{fact_cell(body, label)}</td></tr>'
+        for row, _q, body, label in KEY_FACTS)
+    return (
+        '<div class="tbl keyfacts"><table class="ledger">'
+        f'<caption>Key Facts at a Glance. Checked {CHECKED}. The Gamuda Land project page in the Name row was re-checked on 2 December 2026.</caption>'
+        f'<tbody>{rows}</tbody></table></div>\n')
+
+
+def key_facts_faq():
+    items = "".join(
+        f'<details><summary>{q}</summary><p>{fact_cell(body, label)}</p></details>'
+        for _row, q, body, label in KEY_FACTS)
+    return f'<div class="faq" id="key-facts">{items}</div>\n'
+
+
+def glance_block():
+    return reviewed_line() + key_facts_table() + key_facts_faq()
+
+
+def with_glance(path, body):
+    if path in PROJECT_SKIP or "Key Facts at a Glance" in body:
+        return body
+    marker = byline()
+    if marker not in body:
+        raise SystemExit(f"{path}: no byline to attach the key facts table")
+    return body.replace(marker, marker + glance_block(), 1)
+
+
 HOME = f'''
 <section class="hero"><div class="wrap">
 <p class="pill">Launch window reported for the end of January 2027</p>
@@ -317,18 +446,9 @@ HOME = f'''
 <div class="stat"><b>End Jan 2027</b><span>ebook launch window {R}</span></div>
 </div>
 <p class="trust"><span>Every figure labelled</span><span><a href="https://eservices.cea.gov.sg/aceas/public-register/" rel="noopener">CEA R074023I</a></span><span>PropNex Realty Pte Ltd</span><span>No countdown, no popup</span></p>
-<div class="tbl keyfacts"><table class="ledger"><caption>Key facts, checked {CHECKED}. The Gamuda Land project page in the Name row was re-checked on 2 December 2026.</caption><tbody>
-<tr><th scope="row">Name</th><td>Chencharu Central Residences, the marketing name in use. Gamuda Land, one of the developers, lists the project as “Chencharu Central” on its <a href="https://www.gamudaland.com.my/developments/township/chencharu-central" rel="noopener">website</a> (first checked 25 November 2026; Last Verified: 02 Dec 2026). The full name is not yet confirmed. {R}</td></tr>
-<tr><th scope="row">Also known as</th><td>{AKA}.</td></tr>
-<tr><th scope="row">Tenure</th><td>99-year leasehold. The lease excludes the bus interchange and hawker centre land. {C}</td></tr>
-<tr><th scope="row">Land price</th><td>$1,012,588,989.89, about $980 psf ppr, awarded by HDB on 26 September 2025. {C}</td></tr>
-<tr><th scope="row">Landowners</th><td>Gamuda (Singapore) 50%, Evia MCS 30%, H108 20%. {C}</td></tr>
-<tr><th scope="row">Homes</th><td>About 875. HDB's estimate, which it said may vary. {R}</td></tr>
-<tr><th scope="row">Blocks</th><td>Not yet released by the developer. An agency ebook reports 11 blocks of 12 storeys. {R}</td></tr>
-<tr><th scope="row">Nearest MRT</th><td>Khatib (NS14), within 450 m according to Gamuda's filing. {C}</td></tr>
-<tr><th scope="row">Launch</th><td>End of January 2027, from an agency ebook. The Star and EdgeProp Malaysia report a first-quarter 2027 target. Agent pages give a 16 January preview and a 30 January booking day. None of these is a developer date. {R}</td></tr>
-<tr><th scope="row">Completion</th><td>HDB's project completion period runs to September 2032. No TOP date published by the developer or HDB as of 3 December 2026. {C} Some agent pages list TOP in 2029 without a source. {R}</td></tr>
-</tbody></table></div></div>
+{reviewed_line()}{key_facts_table()}
+<p>Also known as: {AKA}.</p>
+{key_facts_faq()}</div>
 
 <section class="sec"><div class="wrap grid2">
 <div><p class="eyebrow">Where this stands</p><h2>The podium is the product. The price is not proven yet.</h2></div>
@@ -517,6 +637,11 @@ Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news rep
     (ROOT / "indexnow-urls.json").write_text(_j.dumps({"host": HOST.split("//")[1], "key": INDEXNOW_KEY, "keyLocation": f"{HOST}/{INDEXNOW_KEY}.txt",
         "urlList": [HOST + p for p, *_ in pages if p not in ("/thank-you/", "/404.html", "/privacy/")]}, indent=1), encoding="utf-8")
     print(f"wrote {len(written)} html files")
+    import subprocess
+    import sys
+    rc = subprocess.run([sys.executable, str(ROOT / "ops" / "check-geo.py")]).returncode
+    if rc != 0:
+        raise SystemExit(rc)
 
 
 if __name__ == "__main__":
