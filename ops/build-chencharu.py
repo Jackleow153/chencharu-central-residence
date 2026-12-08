@@ -10,7 +10,7 @@ CSS_V = "0"
 UPDATED = "2026-11-18"          # facts last checked (byline); change only after re-verifying
 PUBLISHED = "2026-11-18"
 # dateModified / sitemap lastmod per page: bump only when that page's content materially changes (CLAUDE.md section 6)
-MODIFIED = {"/": "2026-12-02", "/price/": "2026-11-21", "/facts/": "2026-12-02", "/faq/": "2026-11-25",
+MODIFIED = {"/": "2026-12-08", "/price/": "2026-11-21", "/facts/": "2026-12-02", "/faq/": "2026-11-25",
             "/location/": "2026-12-02", "/bus-interchange-hawker-centre/": "2026-11-25", "/vs-chencharu-bto/": "2026-11-25",
             "/launch-date/": "2026-11-23", "/news/": "2026-11-25", "/facilities/": "2026-12-02",
             "/register/": "2026-11-21", "/review/": "2026-11-25",
@@ -70,6 +70,19 @@ def form(name):
 <label class="consent"><input type="checkbox" name="consent" value="yes" required><span>Contact me about Chencharu Central Residences. I have read the <a href="/privacy/">privacy note</a>.</span></label>
 <button class="btn" type="submit">Send me the price list when it is out</button>
 <p class="fine">Name and mobile are required. The unit type is optional. No reservation is made. This is not the developer's site.</p>
+</form>'''
+
+
+def short_form(name):
+    """Name, mobile and consent only. Same Netlify handling as form(), fewer fields."""
+    return f'''<form name="{name}" method="POST" action="/thank-you/" data-netlify="true" netlify-honeypot="bot-field">
+<input type="hidden" name="form-name" value="{name}">
+<p hidden><label>Leave this empty <input name="bot-field"></label></p>
+<div><label for="{name}-name">Name</label><input id="{name}-name" name="name" type="text" autocomplete="name" required></div>
+<div><label for="{name}-mobile">Mobile</label><input id="{name}-mobile" name="mobile" type="tel" autocomplete="tel" inputmode="tel" placeholder="8-digit number" required></div>
+<label class="consent"><input type="checkbox" name="consent" value="yes" required><span>I agree to be contacted by Jack Leow (PropNex) about this project, per the <a href="/privacy/">Privacy Policy</a>.</span></label>
+<button class="btn" type="submit">Send me the floor plans and balance unit chart when released</button>
+<p class="fine">Name and mobile are required. Nothing is reserved. This is not the developer's site.</p>
 </form>'''
 
 
@@ -277,9 +290,10 @@ HOME = f'''
 <p class="eyebrow">Chencharu Close condo · Khatib · Yishun · District 27 · Outside Central Region</p>
 <h1>Chencharu Central Residences</h1>
 <p class="value">Read the land price, the unit mix and the corrections before you treat a guide price as a price list.</p>
-<p class="lede">A 99-year leasehold mixed-use site at Chencharu Close, awarded by HDB on 26 September 2025 for $1,012,588,989.89. Homes are planned above a bus interchange, a hawker centre and shops, near Khatib MRT. No developer price list was found as of 18 November 2026.</p>
-<div class="btns"><a class="btn wa" href="{WA}">WhatsApp Jack</a><a class="btn ghost" href="/price/">See the land price and guide prices</a></div>
+<div class="btns"><a class="btn" href="#plans-form">Download Floor Plans &amp; Balance Unit Chart (when released)</a><a class="btn wa" href="{WA}">WhatsApp Jack</a></div>
 <p class="reassure">Independent guide. Not the developer. Same new-launch list price is the usual market practice. Buyers pay no agent fee on a developer sale. {R}</p>
+<p class="lede">A 99-year leasehold mixed-use site at Chencharu Close, awarded by HDB on 26 September 2025 for $1,012,588,989.89. Homes are planned above a bus interchange, a hawker centre and shops, near Khatib MRT. No developer price list was found as of 18 November 2026.</p>
+<p class="hero-follow"><a class="more" href="/price/">See the land price and guide prices</a></p>
 </div></section>
 <div class="wrap"><div class="stats">
 <div class="stat"><b>875</b><span>homes in the current guide {R}</span></div>
@@ -311,9 +325,19 @@ HOME = f'''
 <section class="sec tint"><div class="wrap">
 <div class="sec-head"><p class="eyebrow">Six pages that answer a search</p><h2>Price, floor plans, showflat, launch date, location and site plan</h2>
 <p>Each is its own page, so a result can point at the question rather than a single sales screen.</p></div>
-<div class="cards">
+<div class="cards pair">
 <a class="card" href="/price/"><b>Price</b><span>The $980 psf ppr land bid, the three-bid gap, and what the agency guide prices do and do not mean.</span><em>Read</em></a>
 <a class="card" href="/floor-plans/"><b>Floor plans</b><span>875 homes in nine reported types, from 527 to 1,389 sq ft. No official plans yet.</span><em>Read</em></a>
+</div>
+<div class="inline-enquiry">
+<div>
+<p class="eyebrow">Floor plans</p>
+<h2>Get the floor plans and balance unit chart when they are released.</h2>
+<p>No official floor plans or balance unit chart had been published as of 18 November 2026. Leave a name and a mobile number. Jack sends both if the developer releases them. Nothing is reserved.</p>
+</div>
+<div class="formcard" id="plans-form">{short_form("plans-register")}</div>
+</div>
+<div class="cards">
 <a class="card" href="/showflat/"><b>Showflat</b><span>No confirmed gallery address. One agent page names Yishun Ring Road and marks it TBC.</span><em>Read</em></a>
 <a class="card" href="/launch-date/"><b>Launch date</b><span>Ebook: end of January 2027. Other pages disagree on 16 and 30 January.</span><em>Read</em></a>
 <a class="card" href="/location/"><b>Location</b><span>Khatib NS14. Orchard is 8 stops. Raffles Place is 12, not 13.</span><em>Read</em></a>
@@ -336,11 +360,11 @@ HOME = f'''
 <p><a class="more" href="/facts/">Open the fact ledger</a></p>
 </div></section>
 
-<section class="sec tint" id="get-list"><div class="wrap cta-grid">
+<section class="sec tint"><div class="wrap cta-grid">
 <div><p class="eyebrow">Price list</p><h2>Leave a name and a mobile number.</h2>
 <p>You get the developer price list and floor plans if they are released, and a note if the January window moves. Nothing is reserved.</p>
 <p><a class="more" href="/register/">Prefer the full form</a></p></div>
-<div class="formcard">{form("quick-register")}</div>
+<div class="formcard" id="get-list">{form("quick-register")}</div>
 </div></section>
 '''
 
