@@ -11,9 +11,9 @@ CSS_V = "0"
 UPDATED = "2026-12-03"          # site-wide facts check (llms.txt, facts.json); page bylines use MODIFIED per page
 PUBLISHED = "2026-11-18"
 # dateModified / sitemap lastmod per page: bump only when that page's content materially changes (CLAUDE.md section 6)
-MODIFIED = {"/": "2026-12-03", "/price/": "2026-12-03", "/facts/": "2026-12-03", "/faq/": "2026-12-03",
+MODIFIED = {"/": "2026-12-11", "/price/": "2026-12-03", "/facts/": "2026-12-11", "/faq/": "2026-12-11",
             "/location/": "2026-11-25", "/bus-interchange-hawker-centre/": "2026-11-25", "/vs-chencharu-bto/": "2026-11-25",
-            "/launch-date/": "2026-12-03", "/news/": "2026-12-03", "/showflat/": "2026-12-03", "/facilities/": "2026-11-25",
+            "/launch-date/": "2026-12-11", "/news/": "2026-12-11", "/showflat/": "2026-12-03", "/facilities/": "2026-11-25",
             "/register/": "2026-11-21", "/review/": "2026-12-06",
             "/privacy/": "2026-11-22"}
 INDEXNOW_KEY = "5d0c7a91e4b24f3c8a6e2b17f9d4c380"
@@ -102,7 +102,7 @@ PROJECT_LD = {
         {"@type": "PropertyValue", "name": "Landowners", "value": "Gamuda (Singapore) 50%, Evia MCS 30%, H108 20% (Gamuda Berhad filing, 29 September 2025)"},
         {"@type": "PropertyValue", "name": "Nearest MRT", "value": "Khatib (NS14), North-South Line; within 450 m per Gamuda's filing"},
         {"@type": "PropertyValue", "name": "Blocks", "value": "Not yet released by the developer"},
-        {"@type": "PropertyValue", "name": "Expected launch", "value": "End of January 2027 (Reported, agency ebook); first-quarter 2027 target (Reported, The Star and EdgeProp Malaysia)"},
+        {"@type": "PropertyValue", "name": "Expected launch", "value": "End of January 2027 (Reported, agency ebook); first-quarter 2027 target (Confirmed as Gamuda Berhad's target, quarterly report to Bursa Malaysia, 29 September 2026)"},
         {"@type": "PropertyValue", "name": "HDB project completion period", "value": "84 months from 26 September 2025, to September 2032"}],
 }
 
@@ -307,7 +307,7 @@ HOME = f'''
 <tr><th scope="row">Homes</th><td>About 875. HDB's estimate, which it said may vary. {R}</td></tr>
 <tr><th scope="row">Blocks</th><td>Not yet released by the developer. An agency ebook reports 11 blocks of 12 storeys. {R}</td></tr>
 <tr><th scope="row">Nearest MRT</th><td>Khatib (NS14), within 450 m according to Gamuda's filing. {C}</td></tr>
-<tr><th scope="row">Launch</th><td>End of January 2027, from an agency ebook. The Star and EdgeProp Malaysia report a first-quarter 2027 target. Agent pages give a 16 January preview and a 30 January booking day. None of these is a developer date. {R}</td></tr>
+<tr><th scope="row">Launch</th><td>End of January 2027, from an agency ebook. {R} Gamuda Berhad's quarterly report to Bursa Malaysia (29 September 2026) targets a launch in the first quarter of 2027. {C} Agent pages give a 16 January preview and a 30 January booking day. None of these is a developer sales date. {R}</td></tr>
 <tr><th scope="row">Completion</th><td>HDB's project completion period runs to September 2032. No TOP date published by the developer or HDB as of 3 December 2026. {C} Some agent pages list TOP in 2029 without a source. {R}</td></tr>
 </tbody></table></div></div>
 
@@ -429,7 +429,7 @@ Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news rep
 - TOP: Some agent and portal pages list TOP in 2029, one as December 2029, without naming a source. No TOP date has been published by the developer or HDB as of 3 December 2026; HDB’s completion period for the whole project runs to September 2032. [Reported for the 2029 claim; Confirmed for the 2032 period]
 - What is the expected price of Chencharu Central Residences? No developer price list has been released as of 3 December 2026; a PropNex agency ebook (16 November 2026) gives guide prices from about $1.3 million for a 2-bedroom, $1.8 million for a 3-bedroom, $2.3 million for a 4-bedroom and $2.8 million for a 5-bedroom (Reported: agency guide, not a developer price list).
 - Marketing name, 875 homes, 11 blocks of 12 storeys, sizes 527–1,389 sq ft, guide prices from about $1.3 million (2-bedroom), $1.8 million (3-bedroom), $2.3 million (4-bedroom) and $2.8 million (5-bedroom): PropNex agency ebook file-dated 16 Nov 2026, not a developer price list [Reported]
-- When is Chencharu Central Residences launching? Chencharu Central Residences is reported to launch at the end of January 2027 (Reported: PropNex agency ebook, 16 November 2026), within a first-quarter 2027 target (Reported: The Star, 25 March 2026; EdgeProp Malaysia, 22 October 2026); agent pages give a 16 January preview and a 30 January booking day, which the developer has not confirmed as of 3 December 2026.
+- When is Chencharu Central Residences launching? Chencharu Central Residences is reported to launch at the end of January 2027 (Reported: PropNex agency ebook, 16 November 2026), within the first-quarter 2027 launch target stated in Gamuda Berhad’s quarterly report to Bursa Malaysia (Confirmed as the company’s target, 29 September 2026); agent pages give a 16 January preview and a 30 January booking day, which the developer has not confirmed as of 11 December 2026.
 - Lease start 24 Dec 2025 [Reported, ebook]. That day is the filing's due date for the final payment, not a receipt
 - Khatib NS14. Yishun NS13 is 1 stop. Orchard is 8 stops. Raffles Place is 12 stops, not 13 [Confirmed]
 - Walk under 6 minutes, fully sheltered, is the ebook's claim. Not measured here [Reported]
@@ -473,7 +473,7 @@ Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news rep
         '"nameStatus":"Reported","aliases":' + __import__("json").dumps(ALIASES) + ','
         '"homes":{"value":875,"label":"Reported","alsoReported":860},'
         '"nearestMrt":"Khatib NS14","stopsToRafflesPlace":12,'
-        '"launch":{"value":"end January 2027","label":"Reported","alsoReported":"Q1 2027 target (The Star 25 Mar 2026; EdgeProp Malaysia 22 Oct 2026)"},'
+        '"launch":{"value":"end January 2027","label":"Reported","companyTarget":{"value":"Q1 2027","label":"Confirmed","source":"Gamuda Berhad quarterly report to Bursa Malaysia, 29 Sep 2026"}},'
         '"operator":{"name":"Jack Leow","cea":"R074023I","agency":"PropNex Realty Pte Ltd","licence":"L3008022J","phone":"+6580621538"}}\n',
         encoding="utf-8")
     (ROOT / "robots.txt").write_text(
