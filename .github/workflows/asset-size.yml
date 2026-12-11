@@ -1,0 +1,77 @@
+# Fail when a PDF or image that Netlify would publish is over 500KB.
+# Floor plans and brochures belong under this limit before they are committed.
+# .git is not site content. ops/ is tooling and is not served (404 in netlify.toml).
+
+name: Asset size
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  served-assets:
+    name: Served PDFs and images under 500KB
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Fail if a served PDF or image exceeds 500KB
+        run: |
+          set -euo pipefail
+
+          # 500KB in the same 1024-byte units as "about 88KB" for assets/og.jpg.
+          limit=$((500 * 1024))
+          tmp="$(mktemp)"
+          trap 'rm -f "$tmp"' EXIT
+
+          find . \
+            -path './.git' -prune -o \
+            -path './ops' -prune -o \
+            -type f \( \
+              -iname '*.pdf' -o \
+              -iname '*.jpg' -o \
+              -iname '*.jpeg' -o \
+              -iname '*.png' -o \
+              -iname '*.webp' -o \
+              -iname '*.avif' -o \
+              -iname '*.gif' \
+            \) -print0 > "$tmp"
+
+          over=0
+          count=0
+          largest=0
+          largest_path="(none)"
+
+          while IFS= read -r -d '' file; do
+            size="$(stat -c '%s' "$file")"
+            count=$((count + 1))
+            kb="$(awk -v s="$size" 'BEGIN { printf "%.1f", s/1024 }')"
+            echo "${kb}KB  ${file}"
+            if [ "$size" -gt "$largest" ]; then
+              largest="$size"
+              largest_path="$file"
+            fi
+            if [ "$size" -gt "$limit" ]; then
+              echo "::error file=${file}::${file} is ${size} bytes, over the 500KB limit (${limit} bytes)"
+              over=$((over + 1))
+            fi
+          done < "$tmp"
+
+          echo "Checked ${count} served PDF/image file(s)."
+          if [ "$count" -eq 0 ]; then
+            echo "No served PDFs or images. Passing."
+            exit 0
+          fi
+          largest_kb="$(awk -v s="$largest" 'BEGIN { printf "%.1f", s/1024 }')"
+          echo "Largest: ${largest_kb}KB ${largest_path} (${largest} bytes)"
+          if [ "$over" -gt 0 ]; then
+            echo "${over} file(s) exceed 500KB."
+            exit 1
+          fi
+          echo "All served PDFs and images are within 500KB."

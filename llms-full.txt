@@ -13,7 +13,8 @@ Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news rep
 - Land awarded 26 September 2025 to Evia MCS Pte Ltd, Gamuda (Singapore) Pte Ltd and H108 Pte Ltd for $1,012,588,989.89 [Confirmed]
 - Bid stated as $979.84 psf ppr on a maximum GFA of 96,007 sq m, which rounds to about $980 [Confirmed, Gamuda Berhad, 29 Sep 2025; Business Times prints about $980]. HDB's award note has also been quoted at 96,008 sq m
 - Second bid $845 million, named in a reproduction of HDB's provisional results as Phoenix Property 1 and Phoenix Property 2, and by The Business Times as Frasers Property, Mitsubishi Estate and Lum Chang. Third bid $692.4 million, Sim Lian [Confirmed on the prices, Business Times, 11 Sep 2025]
-- Site 29,450.3 sq m. Plot ratio 3.26. Height 61 m SHD. HDB estimated 875 homes and said the number may vary [Confirmed]
+- Site 29,450.3 sq m. Plot ratio 3.26. Height 61 m SHD [Confirmed]
+- About 875 homes. HDB estimated 875 and said the number may vary. Evia described about 860 apartments in September 2025 [Reported]
 - Homes minimum 74,507 sq m. Retail maximum 12,600 sq m, one strata lot, no subdivision, at least 1,000 sq m net for a supermarket. Bus interchange minimum 5,400 sq m including 400 sq m of concourse shops. Hawker centre minimum 3,500 sq m [Confirmed, Gamuda filing; single-lot rule from Business Times]
 - The 99-year lease excludes the interchange and hawker land and starts when the government is paid in full. The final 75%, $759,442,000, was due 24 Dec 2025. A receipt was not in the filing [Confirmed on the terms]
 - Land companies: Polaris Times Square Residences Pte Ltd and Times Square Mall Pte Ltd, owned 50/30/20 by Gamuda (Singapore), Evia MCS and H108. Ho Lee Group holds 30 of H108's 100 shares [Confirmed, Gamuda Berhad, 29 Sep 2025]
@@ -26,7 +27,7 @@ Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news rep
 - Lease start 24 Dec 2025 [Reported, ebook]. That day is the filing's due date for the final payment, not a receipt
 - Khatib NS14. Yishun NS13 is 1 stop. Orchard is 8 stops. Raffles Place is 12 stops, not 13 [Confirmed]
 - Walk under 6 minutes, fully sheltered, is the ebook's claim. Not measured here [Reported]
-- Gamuda Land's project page (gamudaland.com.my, checked 25 Nov 2026), titled "Chencharu Central": up to 875 residential units, 12,600 sq m of commercial space, "5-minutes to Khatib MRT" (mode not stated), an integrated bus interchange, and a BCA Green Mark Platinum Super Low Energy (SLE) rating. No BCA certificate for the project found by this guide [Confirmed as the company's statement]
+- Gamuda Land's project page (gamudaland.com.my, checked 25 Nov 2026; Last Verified: 02 Dec 2026), titled "Chencharu Central": up to 875 residential units, 12,600 sq m of commercial space, "5-minutes to Khatib MRT" (mode not stated), an integrated bus interchange, and a BCA Green Mark Platinum Super Low Energy (SLE) rating. No BCA certificate for the project found by this guide [Reported]
 - LTA, September 2026: North-South Corridor viaduct phases from 2029; tunnel from Lentor to the ECP from 2031. A 30-minute claim is not used [Confirmed]
 - Showflat address: not in the ebook [Reported]
 - Chencharu precinct: about 70 hectares, about 10,000 homes by 2040, at least 80% public housing. Chencharu Link is a 400-metre bus-only road. The bungalow at 50 Bah Soon Pah Road is to be adapted for community use in a new park [Confirmed, CNA, 12 Jun 2024, quoting HDB]
@@ -47,7 +48,7 @@ Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news rep
 - [Chencharu Condo Floor Plans & Unit Mix (Chencharu Central)](https://chencharuyishun.sg/floor-plans/): Chencharu Central Residences unit mix: about 875 homes in nine reported types, 527 to 1,389 sq ft, from an agency ebook. No official floor plans as yet.
 - [Chencharu Close Site Plan, Blocks & Podium](https://chencharuyishun.sg/site-plan/): Chencharu Close site plan: a 29,450 sq m site, 96,007 sq m maximum GFA, homes above shops, a hawker centre and a bus interchange. Blocks not yet confirmed.
 - [Chencharu Close Condo Location: Khatib MRT (NS14)](https://chencharuyishun.sg/location/): Chencharu Central Residences location: Chencharu Close, Yishun (D27), within 450 m of Khatib MRT (NS14). Orchard is 8 stops; Raffles Place is 12 stops.
-- [Chencharu Central Residences Showflat: Location & Preview](https://chencharuyishun.sg/showflat/): Chencharu Central Residences showflat: no confirmed address as of 18 Nov 2026. One agent page says Yishun Ring Road, near Wisteria Mall, and marks it TBC.
+- [Chencharu Central Residences Showflat: Location & Preview](https://chencharuyishun.sg/showflat/): Chencharu Central Residences showflat: no confirmed address as of 3 Dec 2026. One agent page says Yishun Ring Road, near Wisteria Mall, and marks it TBC.
 - [Chencharu Central Residences Launch 2027: Chencharu Close, Yishun](https://chencharuyishun.sg/launch-date/): Chencharu Central Residences launch: end Jan 2027 reported. Agent pages give a 16 Jan preview and 30 Jan booking, not developer-confirmed at 3 Dec 2026.
 - [Chencharu Central Residences Facilities and Podium](https://chencharuyishun.sg/facilities/): Chencharu Central Residences facilities: HDB requires a bus interchange, a hawker centre and shops. Club facilities like a 50 m pool are from an ebook.
 - [Schools Near Chencharu Close Condo: Peiying, Naval Base](https://chencharuyishun.sg/schools/): Schools near Chencharu Close named in press reports: Peiying Primary, Naval Base Primary and Secondary, Chung Cheng High (Yishun). Distances unmeasured.
@@ -63,7 +64,7 @@ Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news rep
 - [Chencharu Bus Interchange & Hawker Centre at Chencharu Close](https://chencharuyishun.sg/bus-interchange-hawker-centre/): Chencharu bus interchange and hawker centre: HDB requires at least 5,400 sq m and 3,500 sq m under the Chencharu Close condo. What is fixed, what is not.
 - [Chencharu Condo vs Chencharu BTO: Price, Size, Wait Compared](https://chencharuyishun.sg/vs-chencharu-bto/): Chencharu condo vs Chencharu BTO: Chencharu Acres 4-room flats from $353,000 before grants, against agency guide prices for the condo. Price, size, wait.
 
-Last checked: 2026-12-03
+Last checked: 2026-12-03 (Gamuda Land project page re-checked 2026-12-02)
 
 # Full text of every page
 
@@ -78,11 +79,13 @@ Chencharu Close condo · Khatib · Yishun · District 27 · Outside Central Regi
 
 Read the land price, the unit mix and the corrections before you treat a guide price as a price list.
 
+Download Floor Plans & Balance Unit Chart (when released)WhatsApp Jack (https://wa.me/6580621538?text=Hi%20Jack%2C%20I%27d%20like%20the%20Chencharu%20Central%20Residences%20price%20list%20and%20floor%20plans%20when%20a%20developer%20list%20is%20out.)
+
+Independent guide. Not the developer. Same new-launch list price is the usual market practice. On a typical developer sale the developer pays the agent; treat this as market practice, not a term of this project. [Reported]
+
 A 99-year leasehold mixed-use site at Chencharu Close, awarded by HDB on 26 September 2025 for $1,012,588,989.89. Homes are planned above a bus interchange, a hawker centre and shops, near Khatib MRT. No developer price list was found as of 3 December 2026.
 
-WhatsApp Jack (https://wa.me/6580621538?text=Hi%20Jack%2C%20I%27d%20like%20the%20Chencharu%20Central%20Residences%20price%20list%20and%20floor%20plans%20when%20a%20developer%20list%20is%20out.)See the land price and guide prices
-
-Independent guide. Not the developer. Same new-launch list price is the usual market practice. Buyers pay no agent fee on a developer sale. [Reported]
+See the land price and guide prices
 
 875homes in the current guide [Reported]
 
@@ -94,27 +97,35 @@ End Jan 2027ebook launch window [Reported]
 
 Every figure labelled · CEA R074023I (https://eservices.cea.gov.sg/aceas/public-register/) · PropNex Realty Pte Ltd · No countdown, no popup
 
-Key facts, checked 3 December 2026
+Written and reviewed by Jack Leow (CEA R074023I), PropNex Realty Pte Ltd (CEA Licence L3008022J).
 
-Name | Chencharu Central Residences, the marketing name in use. Gamuda Land, one of the developers, lists the project as “Chencharu Central” on its website (checked 25 November 2026). The full name is not yet confirmed. [Reported]
-
-Also known as | Chencharu Central, Chencharu Close GLS, Chencharu Close condo, Chencharu Close Residences, Chencharu condo, Chencharu Close Residence, Chencharu integrated development, Khatib integrated condo, Khatib new launch condo, Chencharu Grand Residences and Yishun new launch 2027.
-
-Tenure | 99-year leasehold. The lease excludes the bus interchange and hawker centre land. [Confirmed]
-
+Key Facts at a Glance. Checked 3 December 2026. The Gamuda Land project page in the Name row was re-checked on 2 December 2026.
+Name | Chencharu Central Residences is the marketing name in use. Gamuda Land, one of the developers, lists the project as Chencharu Central (first checked 25 November 2026; Last Verified: 02 Dec 2026). The full name is not yet confirmed by the developer. [Reported]
+Tenure | 99-year leasehold. The lease starts when the government receives the full land price, and it excludes the bus interchange and hawker centre land. [Confirmed]
 Land price | $1,012,588,989.89, about $980 psf ppr, awarded by HDB on 26 September 2025. [Confirmed]
-
-Landowners | Gamuda (Singapore) 50%, Evia MCS 30%, H108 20%. [Confirmed]
-
-Homes | About 875. HDB's estimate, which it said may vary. [Reported]
-
-Blocks | Not yet released by the developer. An agency ebook reports 11 blocks of 12 storeys. [Reported]
-
+Homes | HDB estimated 875 and said the number may vary. Evia described about 860 apartments to The Business Times in September 2025. The ebook now says 875 in 11 blocks of 12 storeys. The developer has not released block or storey counts. [Reported]
 Nearest MRT | Khatib (NS14), within 450 m according to Gamuda's filing. [Confirmed]
+Launch | Chencharu Central Residences is reported to launch at the end of January 2027 (Reported: PropNex agency ebook, 16 November 2026), within a first-quarter 2027 target (Reported: The Star, 25 March 2026; EdgeProp Malaysia, 22 October 2026); agent pages give a 16 January preview and a 30 January booking day, which the developer has not confirmed as of 3 December 2026.
 
-Launch | End of January 2027, from an agency ebook. The Star and EdgeProp Malaysia report a first-quarter 2027 target. Agent pages give a 16 January preview and a 30 January booking day. None of these is a developer date. [Reported]
+Also known as: Chencharu Central, Chencharu Close GLS, Chencharu Close condo, Chencharu Close Residences, Chencharu condo, Chencharu Close Residence, Chencharu integrated development, Khatib integrated condo, Khatib new launch condo, Chencharu Grand Residences and Yishun new launch 2027.
 
-Completion | HDB's project completion period runs to September 2032. No TOP date published by the developer or HDB as of 3 December 2026. [Confirmed] Some agent pages list TOP in 2029 without a source. [Reported]
+What is the project name?
+Chencharu Central Residences is the marketing name in use. Gamuda Land, one of the developers, lists the project as Chencharu Central (first checked 25 November 2026; Last Verified: 02 Dec 2026). The full name is not yet confirmed by the developer. [Reported]
+
+What is the tenure?
+99-year leasehold. The lease starts when the government receives the full land price, and it excludes the bus interchange and hawker centre land. [Confirmed]
+
+What was the land price?
+$1,012,588,989.89, about $980 psf ppr, awarded by HDB on 26 September 2025. [Confirmed]
+
+How many homes?
+HDB estimated 875 and said the number may vary. Evia described about 860 apartments to The Business Times in September 2025. The ebook now says 875 in 11 blocks of 12 storeys. The developer has not released block or storey counts. [Reported]
+
+Which MRT is nearest?
+Khatib (NS14), within 450 m according to Gamuda's filing. [Confirmed]
+
+When is Chencharu Central Residences launching?
+Chencharu Central Residences is reported to launch at the end of January 2027 (Reported: PropNex agency ebook, 16 November 2026), within a first-quarter 2027 target (Reported: The Star, 25 March 2026; EdgeProp Malaysia, 22 October 2026); agent pages give a 16 January preview and a 30 January booking day, which the developer has not confirmed as of 3 December 2026.
 
 Where this stands
 
@@ -135,6 +146,13 @@ Each is its own page, so a result can point at the question rather than a single
 
 PriceThe $980 psf ppr land bid, the three-bid gap, and what the agency guide prices do and do not mean.Read
 Floor plans875 homes in nine reported types, from 527 to 1,389 sq ft. No official plans yet.Read
+
+Floor plans
+
+### Get the floor plans and balance unit chart when they are released.
+
+No official floor plans or balance unit chart had been published as of 3 December 2026. Leave a name and a mobile number. Jack sends both if the developer releases them. Nothing is reserved.
+
 ShowflatNo confirmed gallery address. One agent page names Yishun Ring Road and marks it TBC.Read
 Launch dateEbook: end of January 2027. Agent pages give 16 and 30 January; the developer has not confirmed either.Read
 LocationKhatib NS14. Orchard is 8 stops. Raffles Place is 12, not 13.Read
@@ -230,7 +248,7 @@ The ebook prints each figure with its second decimal hidden, for example “$1.3
 
 ### Older analyst comments
 
-On 11 September 2025, the day the tender closed, Knight Frank’s Leonard Tay told The Business Times the residences “could possibly be above $2,300 psf”. CBRE’s Tricia Song pointed at Parktown Residence in Tampines, the last similarly equipped site: 1,041 of 1,193 homes, 87%, at an average $2,360 psf on its February 2025 launch weekend. Those sentences are a year old. They are not a 2026 price list. [Confirmed]
+On 11 September 2025, the day the tender closed, Knight Frank’s Leonard Tay told The Business Times the residences “could possibly be above $2,300 psf”. [Reported] CBRE’s Tricia Song pointed at Parktown Residence in Tampines, the last similarly equipped site: 1,041 of 1,193 homes, 87%, at an average $2,360 psf on its February 2025 launch weekend. [Confirmed] Those sentences are a year old. They are not a 2026 price list.
 
 A September 2025 comment and a November 2026 guide quantum can both be in the market at once. They are not the same kind of number. Wait for the developer’s list before treating either as the price you will pay.
 
@@ -356,7 +374,7 @@ NS22Orchard, 8 stops south. [Confirmed]
 
 NS26Raffles Place, 12 stops south. [Confirmed]
 
-The walk itself is not a surveyed distance. Gamuda’s 29 September 2025 filing says the site is within 450 metres of Khatib MRT. [Confirmed] The ebook says a fully sheltered walk of under 6 minutes. Another project site says about 330 to 350 metres. A listing has used about 460 metres. Gamuda Land’s project page, checked 25 November 2026, says “5-minutes to Khatib MRT” without saying whether that is on foot. This guide did not measure the path, and it does not turn the minutes into metres. The sheltered link is part of a project that is not built. [Reported]
+The walk itself is not a surveyed distance. Gamuda’s 29 September 2025 filing says the site is within 450 metres of Khatib MRT. [Confirmed] The ebook says a fully sheltered walk of under 6 minutes. Another project site says about 330 to 350 metres. A listing has used about 460 metres. Gamuda Land’s project page, checked 25 November 2026 (Last Verified: 02 Dec 2026), says “5-minutes to Khatib MRT” without saying whether that is on foot. This guide did not measure the path, and it does not turn the minutes into metres. The sheltered link is part of a project that is not built. [Reported]
 
 ### Khatib new launch: where this condo sits
 
@@ -496,9 +514,9 @@ Hawker centre, minimum 3,500 sq m. [Confirmed]
 
 Commercial space, maximum 12,600 sq m. At least 1,000 sq m of net floor area is for a supermarket. The Business Times says this commercial component is one strata lot and cannot be subdivided. [Confirmed]
 
-Gamuda Land’s own project page, checked 25 November 2026, adds a BCA Green Mark Platinum Super Low Energy (SLE) rating and says the project will be designed in line with Singapore’s Green Plan 2030. [Confirmed] That is the company’s statement about a building not yet built. This guide has not found a BCA certificate for it.
+Gamuda Land’s own project page, checked 25 November 2026 (Last Verified: 02 Dec 2026), adds a BCA Green Mark Platinum Super Low Energy (SLE) rating and says the project will be designed in line with Singapore’s Green Plan 2030. [Reported] That is the company’s statement about a building not yet built. This guide has not found a BCA certificate for it.
 
-The ebook is more specific: an air-conditioned interchange, 40 stalls and about 720 seats, and a mall with shops and food directly under the homes. The stall count and the air-conditioning are Reported. The supermarket minimum is already in the land filing. [Reported]
+The ebook is more specific: an air-conditioned interchange, 40 stalls and about 720 seats, and a mall with shops and food directly under the homes. The stall count and the air-conditioning are Reported. The supermarket minimum is already in the land filing. [Confirmed]
 
 ### Club facilities named only in the ebook
 
@@ -598,7 +616,7 @@ HDB’s completion period runs to September 2032. You are buying a long build on
 
 ### Our verdict on price
 
-For a 3-bedroom: buy at or below about $2,390 psf (about $2.10 million for 880 sq ft); walk away above about $2,510 psf (about $2.21 million). [Estimate · low confidence] We compare like for like by size against the closest competitors: The Estuary, within 1 km, and North Park Residences in Yishun, which is also integrated and sits at an MRT station. Converted to a brand-new integrated launch, they work out to about $2,390 psf for a 3-bedroom. That adds 5% for the older floor-area rules, a new-launch premium that rises with each competitor’s age (about 31% to 43% here, as they were completed in 2013 and 2018), and 10% for being integrated where the competitor is not. The Estuary’s 3-bedroom-size resales averaged about $1,344 psf over the last 12 months. At the $2,300 to $2,450 psf analysts expect, a 3-bedroom is at or below our walk-away price, and the base case makes about +20% in total by 2032 after stamp duty and selling costs (about 3.6% a year). Family sizes are what most buyers here want, but Yishun’s HDB upgraders would need some savings on top of their flat sale for a 3-bedroom, and there are few landed homes nearby, so resale buyers for the bigger units are fewer. For the widest appeal, choose a 3- or 4-bedroom of about 1,000 sq ft or more. [Estimate · low confidence] The full working is in our Chencharu analysis on sellingsgproperty.com (https://www.sellingsgproperty.com/condo-analysis/chencharu-central-residences/).
+For a 3-bedroom, our estimated like-for-like range is about $2,390 to $2,510 psf (about $2.10 million to about $2.21 million for 880 sq ft). Estimate only. Not a developer price, valuation or advice. [Estimate · low confidence] We compare like for like by size against the closest competitors: The Estuary, within 1 km, and North Park Residences in Yishun, which is also integrated and sits at an MRT station. Converted to a brand-new integrated launch, they work out to about $2,390 psf for a 3-bedroom. That adds 5% for the older floor-area rules, a new-launch premium that rises with each competitor’s age (about 31% to 43% here, as they were completed in 2013 and 2018), and 10% for being integrated where the competitor is not. The Estuary’s 3-bedroom-size resales averaged about $1,344 psf over the last 12 months. Family sizes are what most buyers here want, but Yishun’s HDB upgraders would need some savings on top of their flat sale for a 3-bedroom, and there are few landed homes nearby, so resale buyers for the bigger units are fewer. For the widest appeal, choose a 3- or 4-bedroom of about 1,000 sq ft or more. The full working is in our Chencharu analysis on sellingsgproperty.com (https://www.sellingsgproperty.com/condo-analysis/chencharu-central-residences/).
 
 ### Who it suits
 
@@ -610,7 +628,7 @@ It is a weak fit if you need a psf you can defend this month, if you want a shop
 
 The second bid was $845 million. The winner paid about $168 million more. That premium has to come back in the selling price or in a reading of the podium that the under-bidders did not share.
 
-Marcus Chu, CEO of ERA, said on 11 September 2025 that the land rate reflects the hawker centre and bus interchange, not a cheap Outside Central Region plot. He also said the cost of building those two uses is likely to be reimbursed. That reimbursement is his comment. It is not a sentence in the Gamuda filing. [Reported]
+Marcus Chu, CEO of ERA, said on 11 September 2025 that the land rate reflects the hawker centre and bus interchange, and that this is not a low-priced Outside Central Region plot. He also said the cost of building those two uses is likely to be reimbursed. That reimbursement is his comment. It is not a sentence in the Gamuda filing. [Reported]
 
 The lease starts when the government receives the full land price. Gamuda set the final 75% due on 24 December 2025, and the ebook uses that day as the lease start. A receipt was not in the filing. If the money was received then, the 99-year clock is already running while HDB’s completion period runs to September 2032.
 
@@ -650,7 +668,7 @@ Gamuda Berhad, 29 September 2025. Out of 100 shares in each company. [Confirmed]
 
 Evia MCS was incorporated on 29 August 2025. Its shares are held by Evia Real Estate (12) Pte Ltd, 2 of 3, and MCSL Pte Ltd, 1 of 3. H108 was incorporated on 17 March 2025. Its 100 shares are held by Atad Investment, 30, Ho Lee Group Pte Ltd, 30, Ideal Plumbing Holding, 20, and OES Holdings, 20. Ho Lee is a shareholder of H108. It is not a one-third partner in the land companies. [Confirmed]
 
-The same announcement says the fresh 99-year lease starts when the government receives the full price, and that the lease does not include the bus interchange and hawker centre land. It also said the scheme was not final: up to 875 homes, and a preliminary main construction cost of about $448 per square foot excluding land. That figure is a cost comment, not a selling price. [Confirmed]
+The same announcement says the fresh 99-year lease starts when the government receives the full price, and that the lease does not include the bus interchange and hawker centre land. [Confirmed] It also said the scheme was not final: up to 875 homes. [Reported] It gave a preliminary main construction cost of about $448 per square foot excluding land. That figure is a cost comment, not a selling price. [Confirmed]
 
 The ebook’s line “Evia Real Estate, Gamuda Land and Ho Lee Group” is the market name for that consortium. The Business Times used the same description. It is not the share table. [Reported]
 
@@ -676,13 +694,15 @@ By Jack Leow, CEA R074023I · Last checked 3 December 2026
 
 Fact | Status | Source
 
-Project name “Chencharu Central Residences” | [Reported] | Marketing name in the PropNex agency ebook, 16 Nov 2026. Gamuda Land, one of the three developer groups, lists the project as “Chencharu Central” on its own website (checked 25 Nov 2026), without “Residences”. The condo’s full name is not yet confirmed by the developer, HDB or a Gamuda filing. Also used: Chencharu Central, Chencharu Close GLS, Chencharu Close condo, Chencharu Close Residences, Chencharu condo, Chencharu Close Residence, Chencharu integrated development, Khatib integrated condo, Khatib new launch condo, Chencharu Grand Residences and Yishun new launch 2027. “Chencharu Grand Residences” appears on an agent marketing site; the developer has not used it
+Project name “Chencharu Central Residences” | [Reported] | Marketing name in the PropNex agency ebook, 16 Nov 2026. Gamuda Land, one of the three developer groups, lists the project as “Chencharu Central” on its own website (checked 25 Nov 2026; Last Verified: 02 Dec 2026), without “Residences”. The condo’s full name is not yet confirmed by the developer, HDB or a Gamuda filing. Also used: Chencharu Central, Chencharu Close GLS, Chencharu Close condo, Chencharu Close Residences, Chencharu condo, Chencharu Close Residence, Chencharu integrated development, Khatib integrated condo, Khatib new launch condo, Chencharu Grand Residences and Yishun new launch 2027. “Chencharu Grand Residences” appears on an agent marketing site; the developer has not used it
 
 Tenure: 99-year leasehold | [Confirmed] | Gamuda Berhad, 29 Sep 2025 (https://gamuda.listedcompany.com/news.html/id/2580621); HDB’s sold-sites record (https://www.hdb.gov.sg/-/media/business-partners/land-developers-and-land-users/buying-land-land-sales/sites-sold-by-hdb/Mix-Residential-Site-Sold-14-Jan-2026.pdf)
 
 Site awarded 26 Sep 2025 for $1,012,588,989.89 to Evia MCS, Gamuda (Singapore) and H108 | [Confirmed] | HDB award note (https://www.hdb.gov.sg/-/media/business-partners/land-developers-and-land-users/buying-land-land-sales/sites-sold-by-hdb/Mix-Residential-Site-Sold-14-Jan-2026.pdf); HDB final tender results (https://www.hdb.gov.sg/hdb-pulse/news/2025/final-tender-results-chencharu-close-sembawang-road)
 
-Site area 29,450.3 sq m; height 61 m SHD; about 875 homes, number may vary. Maximum GFA quoted as 96,008 sq m on the award note and 96,007 sq m in Gamuda’s filing | [Confirmed] | HDB award note (https://www.hdb.gov.sg/-/media/business-partners/land-developers-and-land-users/buying-land-land-sales/sites-sold-by-hdb/Mix-Residential-Site-Sold-14-Jan-2026.pdf); Gamuda Berhad, 29 Sep 2025 (https://gamuda.listedcompany.com/news.html/id/2580621)
+Site area 29,450.3 sq m; height 61 m SHD. Maximum GFA quoted as 96,008 sq m on the award note and 96,007 sq m in Gamuda’s filing | [Confirmed] | HDB award note (https://www.hdb.gov.sg/-/media/business-partners/land-developers-and-land-users/buying-land-land-sales/sites-sold-by-hdb/Mix-Residential-Site-Sold-14-Jan-2026.pdf); Gamuda Berhad, 29 Sep 2025 (https://gamuda.listedcompany.com/news.html/id/2580621)
+
+About 875 homes. HDB’s tender estimate, which it said may vary. Evia described about 860 apartments in September 2025 | [Reported] | HDB award note (https://www.hdb.gov.sg/-/media/business-partners/land-developers-and-land-users/buying-land-land-sales/sites-sold-by-hdb/Mix-Residential-Site-Sold-14-Jan-2026.pdf); The Business Times, September 2025, quoting Evia’s managing partner. Not a developer unit count
 
 Plot ratio 3.26. Bid stated as $979.84 psf ppr, which rounds to about $980 | [Confirmed] | Gamuda Berhad, 29 Sep 2025 (https://gamuda.listedcompany.com/news.html/id/2580621). The Business Times prints about $980.
 
@@ -716,7 +736,7 @@ Within 450 m of Khatib MRT | [Confirmed] | Gamuda’s prospects paragraph, 29 Se
 
 Walk under 6 minutes, fully sheltered | [Reported] | Ebook. Not measured for this guide
 
-Gamuda Land’s project page, “Chencharu Central”: up to 875 homes, 12,600 sq m commercial, “5-minutes to Khatib MRT”, integrated bus interchange, BCA Green Mark Platinum Super Low Energy (SLE) rating | [Confirmed] | gamudaland.com.my developments page (https://www.gamudaland.com.my/developments/township/chencharu-central), checked 25 Nov 2026. The company’s statement: it does not say whether 5 minutes is on foot, and this guide has not found a BCA certificate for the project
+Gamuda Land’s project page, “Chencharu Central”: up to 875 homes, 12,600 sq m commercial, “5-minutes to Khatib MRT”, integrated bus interchange, BCA Green Mark Platinum Super Low Energy (SLE) rating | [Reported] | gamudaland.com.my developments page (https://www.gamudaland.com.my/developments/township/chencharu-central), checked 25 Nov 2026; Last Verified: 02 Dec 2026. The company’s statement: it does not say whether 5 minutes is on foot, and this guide has not found a BCA certificate for the project
 
 40 stalls, about 720 seats, air-conditioned interchange, facility list, P&T, Tinderbox, Index Design | [Reported] | Ebook only
 
@@ -738,7 +758,9 @@ About 40% of that patch is forest on abandoned plantation land | [Confirmed] | T
 
 Clearance expected in the third quarter of 2026, after an environmental management plan and approvals. The Straits Times said late 2026 | [Reported] | The EIA report’s schedule, and The Straits Times, 11 Dec 2025. The two wordings are not the same date
 
-Knight Frank: possibly above $2,300 psf. Parktown: 1,041 of 1,193 at $2,360 psf in Feb 2025 | [Confirmed] | The Business Times, 11 Sep 2025; also EdgeProp, 11 Sep 2025 (https://www.edgeprop.sg/property-news/evia-real-estate-led-consortium-submits-top-bid-980-psf-ppr-first-mixed-use-site-chencharu-close). Dated comments, not a price list
+Knight Frank: possibly above $2,300 psf | [Reported] | The Business Times, 11 Sep 2025, quoting Leonard Tay; also EdgeProp, 11 Sep 2025 (https://www.edgeprop.sg/property-news/evia-real-estate-led-consortium-submits-top-bid-980-psf-ppr-first-mixed-use-site-chencharu-close). A dated comment, not a price list
+
+Parktown Residence: 1,041 of 1,193 homes at an average $2,360 psf in February 2025 | [Confirmed] | The Business Times, 11 Sep 2025, quoting CBRE’s Tricia Song; also EdgeProp, 11 Sep 2025 (https://www.edgeprop.sg/property-news/evia-real-estate-led-consortium-submits-top-bid-980-psf-ppr-first-mixed-use-site-chencharu-close). A past launch result, not a price for this project
 
 $1.30 million on 527 sq ft is about $2,467 psf | [Estimate] | This guide’s arithmetic on the bottom of an unstated digit
 
@@ -756,17 +778,11 @@ FAQ
 This is not the official project website. HDB sold the land. A developer price list was not found on 3 December 2026.
 By Jack Leow, CEA R074023I · Last checked 3 December 2026
 
-When is Chencharu Central Residences launching?
-Chencharu Central Residences is reported to launch at the end of January 2027 (Reported: PropNex agency ebook, 16 November 2026), within a first-quarter 2027 target (Reported: The Star, 25 March 2026; EdgeProp Malaysia, 22 October 2026); agent pages give a 16 January preview and a 30 January booking day, which the developer has not confirmed as of 3 December 2026.
-
 What is the expected price of Chencharu Central Residences?
 No developer price list has been released as of 3 December 2026; a PropNex agency ebook (16 November 2026) gives guide prices from about $1.3 million for a 2-bedroom, $1.8 million for a 3-bedroom, $2.3 million for a 4-bedroom and $2.8 million for a 5-bedroom (Reported: agency guide, not a developer price list).
 
 Who is the developer?
 HDB awarded the site to Evia MCS Pte Ltd, Gamuda (Singapore) Pte Ltd and H108 Pte Ltd. Gamuda’s filing gives Gamuda (Singapore) 50%, Evia MCS 30% and H108 20% of Polaris Times Square Residences and of Times Square Mall. Ho Lee Group holds 30 of H108’s 100 shares. It is not a one-third partner. [Confirmed]
-
-What is the tenure?
-99-year leasehold. The lease starts when the government receives the full land price, and it excludes the bus interchange and hawker centre land. [Confirmed]
 
 Is it called anything else?
 Chencharu Central Residences is the marketing name in use, and the developer has not confirmed it yet. Gamuda Land, one of the three developer groups, lists the project as “Chencharu Central” on its own website, without “Residences”. [Confirmed] Also known as Chencharu Central, Chencharu Close GLS, Chencharu Close condo, Chencharu Close Residences, Chencharu condo, Chencharu Close Residence, Chencharu integrated development, Khatib integrated condo, Khatib new launch condo, Chencharu Grand Residences and Yishun new launch 2027. “Chencharu Grand Residences” appears on an agent marketing site; the developer has not used that name either. [Reported]
@@ -776,9 +792,6 @@ Yes. This project at Chencharu Close is within 450 metres of Khatib MRT (NS14), 
 
 Should I buy the Chencharu condo or a Chencharu BTO flat?
 They serve different buyers. A 4-room flat at Chencharu Acres, HDB’s November 2026 BTO, is $353,000 to $428,000 before grants, with income and ownership rules. [Confirmed] The condo has no developer price list yet; agency guide prices start from about $1.8 million for a three-bedroom. [Reported] See the full comparison.
-
-How many homes?
-HDB estimated 875 and said the number may vary. Evia described about 860 apartments to The Business Times in September 2025. The ebook now says 875 in 11 blocks of 12 storeys. The developer has not released block or storey counts. [Reported]
 
 How far is the MRT?
 Khatib is NS14. Yishun and Northpoint City are one stop. Orchard is 8 stops. Raffles Place is 12 stops, not 13. [Confirmed] Gamuda’s filing says within 450 metres, the ebook says a sheltered walk under 6 minutes, and Gamuda Land’s project page says 5 minutes without naming the mode. This guide did not measure the path. [Reported]
@@ -847,7 +860,7 @@ By Jack Leow, CEA R074023I · Last checked 3 December 2026
 
 3 Dec 2026Dates and TOP claims rechecked Many more agent pages now give a 16 January 2027 preview and a 30 January booking day, and some list TOP in 2029. None cites the developer, HDB or a news report. No developer price list, sales date or TOP date has been published. [Reported]
 
-25 Nov 2026Gamuda Land lists the project as “Chencharu Central” Its developments page names it “Chencharu Central”, without “Residences”, with up to 875 homes, 12,600 sq m of commercial space, “5-minutes to Khatib MRT” and a BCA Green Mark Platinum Super Low Energy rating. [Confirmed] The condo’s full name is still not confirmed, so this guide keeps the name Reported. [Reported]
+25 Nov 2026Gamuda Land lists the project as “Chencharu Central” Its developments page names it “Chencharu Central”, without “Residences”. [Confirmed] It also lists up to 875 homes, 12,600 sq m of commercial space, “5-minutes to Khatib MRT” and a BCA Green Mark Platinum Super Low Energy rating. [Reported] The condo’s full name is still not confirmed, so this guide keeps the name Reported. [Reported]
 
 18 Nov 2026HDB’s June 2024 precinct plan was checked against CNA The 400-metre bus road and the bungalow at 50 Bah Soon Pah Road are in this guide as HDB’s plan. The ebook’s 5,200 flats is not used as a total. There is still no developer price list.
 
@@ -867,7 +880,7 @@ Sep 2026LTA revises the North-South Corridor Viaduct phases from 2029. Tunnel to
 
 26 Sep 2025HDB awards Chencharu Close $1,012,588,989.89. [Confirmed]
 
-11 Sep 2025Three bids reported Second bid $845 million. Knight Frank comments above $2,300 psf. [Confirmed]
+11 Sep 2025Three bids reported Second bid $845 million. [Confirmed] Knight Frank comments above $2,300 psf. [Reported]
 
 A new row belongs here on the day a developer price list, a floor plan or a showflat address is published. Not before.
 
@@ -919,7 +932,7 @@ Hawker centre | At least 3,500 sq m, about 37,674 sq ft. [Confirmed]
 
 Shops | At most 12,600 sq m, with at least 1,000 sq m net for a supermarket. One strata lot that cannot be subdivided. [Confirmed]
 
-Homes | At least 74,507 sq m of the maximum 96,007 sq m GFA. About 875 homes. [Confirmed]
+Homes | At least 74,507 sq m of the maximum 96,007 sq m GFA. [Confirmed] About 875 homes. [Reported]
 
 Lease | The condo’s 99-year lease does not include the land the interchange and hawker centre sit on. [Confirmed]
 
@@ -937,7 +950,7 @@ HDB’s 2024 plan for the Chencharu estate also includes Chencharu Link, a 400-m
 
 ### A Yishun integrated development: what it means day to day
 
-Buses and food downstairs. Residents will live over an interchange, a hawker centre and a supermarket, within 450 metres of Khatib MRT. [Confirmed]
+Buses and food downstairs. Residents will live over an interchange, a hawker centre and a supermarket, within 450 metres of Khatib MRT, according to Gamuda's filing. [Confirmed]
 
 Footfall and noise. An interchange and a hawker centre bring buses and crowds from the whole new estate. When floor plans are out, check which blocks face the interchange and the hawker centre.
 
@@ -983,7 +996,7 @@ BTO figures: HDB’s November 2026 sales exercise as published by CNA and report
 
 ### How to think about it
 
-If you qualify for the BTO and the price matters most, the BTO is the far cheaper way into the same estate. A 4-room flat of about 93 sq m costs less than a quarter of the condo’s agency guide for a three-bedroom of 74 to 89 sq m.
+If you qualify for the BTO and the price matters most, the BTO has a much lower price. A 4-room flat of about 93 sq m costs less than a quarter of the condo’s agency guide for a three-bedroom of 74 to 89 sq m.
 
 If you already own an HDB flat past its minimum occupation period, or earn above the BTO income ceiling, the condo is the new home you can buy in Chencharu.
 

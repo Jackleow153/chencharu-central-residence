@@ -13,7 +13,8 @@ Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news rep
 - Land awarded 26 September 2025 to Evia MCS Pte Ltd, Gamuda (Singapore) Pte Ltd and H108 Pte Ltd for $1,012,588,989.89 [Confirmed]
 - Bid stated as $979.84 psf ppr on a maximum GFA of 96,007 sq m, which rounds to about $980 [Confirmed, Gamuda Berhad, 29 Sep 2025; Business Times prints about $980]. HDB's award note has also been quoted at 96,008 sq m
 - Second bid $845 million, named in a reproduction of HDB's provisional results as Phoenix Property 1 and Phoenix Property 2, and by The Business Times as Frasers Property, Mitsubishi Estate and Lum Chang. Third bid $692.4 million, Sim Lian [Confirmed on the prices, Business Times, 11 Sep 2025]
-- Site 29,450.3 sq m. Plot ratio 3.26. Height 61 m SHD. HDB estimated 875 homes and said the number may vary [Confirmed]
+- Site 29,450.3 sq m. Plot ratio 3.26. Height 61 m SHD [Confirmed]
+- About 875 homes. HDB estimated 875 and said the number may vary. Evia described about 860 apartments in September 2025 [Reported]
 - Homes minimum 74,507 sq m. Retail maximum 12,600 sq m, one strata lot, no subdivision, at least 1,000 sq m net for a supermarket. Bus interchange minimum 5,400 sq m including 400 sq m of concourse shops. Hawker centre minimum 3,500 sq m [Confirmed, Gamuda filing; single-lot rule from Business Times]
 - The 99-year lease excludes the interchange and hawker land and starts when the government is paid in full. The final 75%, $759,442,000, was due 24 Dec 2025. A receipt was not in the filing [Confirmed on the terms]
 - Land companies: Polaris Times Square Residences Pte Ltd and Times Square Mall Pte Ltd, owned 50/30/20 by Gamuda (Singapore), Evia MCS and H108. Ho Lee Group holds 30 of H108's 100 shares [Confirmed, Gamuda Berhad, 29 Sep 2025]
@@ -26,7 +27,7 @@ Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news rep
 - Lease start 24 Dec 2025 [Reported, ebook]. That day is the filing's due date for the final payment, not a receipt
 - Khatib NS14. Yishun NS13 is 1 stop. Orchard is 8 stops. Raffles Place is 12 stops, not 13 [Confirmed]
 - Walk under 6 minutes, fully sheltered, is the ebook's claim. Not measured here [Reported]
-- Gamuda Land's project page (gamudaland.com.my, checked 25 Nov 2026), titled "Chencharu Central": up to 875 residential units, 12,600 sq m of commercial space, "5-minutes to Khatib MRT" (mode not stated), an integrated bus interchange, and a BCA Green Mark Platinum Super Low Energy (SLE) rating. No BCA certificate for the project found by this guide [Confirmed as the company's statement]
+- Gamuda Land's project page (gamudaland.com.my, checked 25 Nov 2026; Last Verified: 02 Dec 2026), titled "Chencharu Central": up to 875 residential units, 12,600 sq m of commercial space, "5-minutes to Khatib MRT" (mode not stated), an integrated bus interchange, and a BCA Green Mark Platinum Super Low Energy (SLE) rating. No BCA certificate for the project found by this guide [Reported]
 - LTA, September 2026: North-South Corridor viaduct phases from 2029; tunnel from Lentor to the ECP from 2031. A 30-minute claim is not used [Confirmed]
 - Showflat address: not in the ebook [Reported]
 - Chencharu precinct: about 70 hectares, about 10,000 homes by 2040, at least 80% public housing. Chencharu Link is a 400-metre bus-only road. The bungalow at 50 Bah Soon Pah Road is to be adapted for community use in a new park [Confirmed, CNA, 12 Jun 2024, quoting HDB]
@@ -47,7 +48,7 @@ Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news rep
 - [Chencharu Condo Floor Plans & Unit Mix (Chencharu Central)](https://chencharuyishun.sg/floor-plans/): Chencharu Central Residences unit mix: about 875 homes in nine reported types, 527 to 1,389 sq ft, from an agency ebook. No official floor plans as yet.
 - [Chencharu Close Site Plan, Blocks & Podium](https://chencharuyishun.sg/site-plan/): Chencharu Close site plan: a 29,450 sq m site, 96,007 sq m maximum GFA, homes above shops, a hawker centre and a bus interchange. Blocks not yet confirmed.
 - [Chencharu Close Condo Location: Khatib MRT (NS14)](https://chencharuyishun.sg/location/): Chencharu Central Residences location: Chencharu Close, Yishun (D27), within 450 m of Khatib MRT (NS14). Orchard is 8 stops; Raffles Place is 12 stops.
-- [Chencharu Central Residences Showflat: Location & Preview](https://chencharuyishun.sg/showflat/): Chencharu Central Residences showflat: no confirmed address as of 18 Nov 2026. One agent page says Yishun Ring Road, near Wisteria Mall, and marks it TBC.
+- [Chencharu Central Residences Showflat: Location & Preview](https://chencharuyishun.sg/showflat/): Chencharu Central Residences showflat: no confirmed address as of 3 Dec 2026. One agent page says Yishun Ring Road, near Wisteria Mall, and marks it TBC.
 - [Chencharu Central Residences Launch 2027: Chencharu Close, Yishun](https://chencharuyishun.sg/launch-date/): Chencharu Central Residences launch: end Jan 2027 reported. Agent pages give a 16 Jan preview and 30 Jan booking, not developer-confirmed at 3 Dec 2026.
 - [Chencharu Central Residences Facilities and Podium](https://chencharuyishun.sg/facilities/): Chencharu Central Residences facilities: HDB requires a bus interchange, a hawker centre and shops. Club facilities like a 50 m pool are from an ebook.
 - [Schools Near Chencharu Close Condo: Peiying, Naval Base](https://chencharuyishun.sg/schools/): Schools near Chencharu Close named in press reports: Peiying Primary, Naval Base Primary and Secondary, Chung Cheng High (Yishun). Distances unmeasured.
@@ -63,4 +64,4 @@ Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news rep
 - [Chencharu Bus Interchange & Hawker Centre at Chencharu Close](https://chencharuyishun.sg/bus-interchange-hawker-centre/): Chencharu bus interchange and hawker centre: HDB requires at least 5,400 sq m and 3,500 sq m under the Chencharu Close condo. What is fixed, what is not.
 - [Chencharu Condo vs Chencharu BTO: Price, Size, Wait Compared](https://chencharuyishun.sg/vs-chencharu-bto/): Chencharu condo vs Chencharu BTO: Chencharu Acres 4-room flats from $353,000 before grants, against agency guide prices for the condo. Price, size, wait.
 
-Last checked: 2026-12-03
+Last checked: 2026-12-03 (Gamuda Land project page re-checked 2026-12-02)
