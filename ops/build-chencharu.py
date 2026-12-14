@@ -8,12 +8,12 @@ import re
 ROOT = Path(__file__).resolve().parents[1]   # repo root; this script lives in ops/ (never served)
 HOST = "https://chencharuyishun.sg"
 CSS_V = "0"
-UPDATED = "2026-12-03"          # site-wide facts check (llms.txt, facts.json); page bylines use MODIFIED per page
+UPDATED = "2026-12-14"          # site-wide facts check (llms.txt, facts.json); page bylines use MODIFIED per page
 PUBLISHED = "2026-11-18"
 # dateModified / sitemap lastmod per page: bump only when that page's content materially changes (CLAUDE.md section 6)
-MODIFIED = {"/": "2026-12-11", "/price/": "2026-12-03", "/facts/": "2026-12-11", "/faq/": "2026-12-11",
+MODIFIED = {"/": "2026-12-14", "/price/": "2026-12-03", "/facts/": "2026-12-14", "/faq/": "2026-12-14",
             "/location/": "2026-11-25", "/bus-interchange-hawker-centre/": "2026-11-25", "/vs-chencharu-bto/": "2026-11-25",
-            "/launch-date/": "2026-12-11", "/news/": "2026-12-11", "/showflat/": "2026-12-14", "/facilities/": "2026-11-25",
+            "/launch-date/": "2026-12-14", "/news/": "2026-12-11", "/showflat/": "2026-12-14", "/facilities/": "2026-11-25",
             "/register/": "2026-11-21", "/floor-plans/": "2026-12-14", "/review/": "2026-12-06",
             "/privacy/": "2026-11-22"}
 INDEXNOW_KEY = "5d0c7a91e4b24f3c8a6e2b17f9d4c380"
@@ -308,7 +308,7 @@ HOME = f'''
 <tr><th scope="row">Blocks</th><td>Not yet released by the developer. An agency ebook reports 11 blocks of 12 storeys. {R}</td></tr>
 <tr><th scope="row">Nearest MRT</th><td>Khatib (NS14), within 450 m according to Gamuda's filing. {C}</td></tr>
 <tr><th scope="row">Launch</th><td>End of January 2027, from an agency ebook. {R} Gamuda Berhad's quarterly report to Bursa Malaysia (29 September 2026) targets a launch in the first quarter of 2027. {C} Agent pages give a 16 January preview and a 30 January booking day. None of these is a developer sales date. {R}</td></tr>
-<tr><th scope="row">Completion</th><td>HDB's project completion period runs to September 2032. No TOP date published by the developer or HDB as of 3 December 2026. {C} Some agent pages list TOP in 2029 without a source. {R}</td></tr>
+<tr><th scope="row">Completion</th><td>HDB's project completion period runs to September 2032. No TOP date published by the developer or HDB as of 14 December 2026. {C} ERA’s project fact sheet lists an expected TOP of 30 December 2029; that is agency-published, not a developer or HDB date. {R}</td></tr>
 </tbody></table></div></div>
 
 <section class="sec"><div class="wrap grid2">
@@ -324,7 +324,7 @@ HOME = f'''
 <div class="cards">
 <a class="card" href="/price/"><b>Price</b><span>The $980 psf ppr land bid, the three-bid gap, and what the agency guide prices do and do not mean.</span><em>Read</em></a>
 <a class="card" href="/floor-plans/"><b>Floor plans</b><span>875 homes in nine reported types, from 527 to 1,389 sq ft. No official plans yet.</span><em>Read</em></a>
-<a class="card" href="/showflat/"><b>Showflat</b><span>No confirmed gallery address. One agent page names Yishun Ring Road and marks it TBC.</span><em>Read</em></a>
+<a class="card" href="/showflat/"><b>Showflat</b><span>No confirmed gallery address. Several agency pages name Yishun Ring Road, marked TBC.</span><em>Read</em></a>
 <a class="card" href="/launch-date/"><b>Launch date</b><span>Ebook: end of January 2027. Agent pages give 16 and 30 January; the developer has not confirmed either.</span><em>Read</em></a>
 <a class="card" href="/location/"><b>Location</b><span>Khatib NS14. Orchard is 8 stops. Raffles Place is 12, not 13.</span><em>Read</em></a>
 <a class="card" href="/site-plan/"><b>Site plan</b><span>How the GFA splits between homes, shops, the hawker centre and the interchange.</span><em>Read</em></a>
@@ -340,7 +340,7 @@ HOME = f'''
 <tr><td>“Developer price list” from about $1.3 million</td><td>The PropNex ebook calls these guide prices, subject to change. No developer price list was found. {R}</td></tr>
 <tr><td>Exactly 875 homes</td><td>HDB’s tender estimate was 875 and it said the developer’s number may vary. In September 2025 Evia’s managing partner told The Business Times the scheme included about 860 apartments. The ebook now says 875. {R}</td></tr>
 <tr><td>Evia, Gamuda and Ho Lee as equal developers</td><td>HDB’s tenderers are Evia MCS, Gamuda (Singapore) and H108. Gamuda’s filing gives Gamuda (Singapore) 50%, Evia MCS 30% and H108 20% of the two land companies. Ho Lee Group holds 30 of H108’s 100 shares. {C}</td></tr>
-<tr><td>TOP in 2029 or 2030 (one page says December 2029)</td><td>HDB set a project completion period of 84 months from acceptance of the tender on 26 September 2025, which runs to September 2032. That is not a published residential TOP date, and no developer or HDB TOP date has been published as of 3 December 2026. The 2029 pages name no source. {C}</td></tr>
+<tr><td>TOP in 2029 or 2030 stated as a confirmed date (ERA’s fact sheet gives 30 December 2029, agency-published)</td><td>HDB set a project completion period of 84 months from acceptance of the tender on 26 September 2025, which runs to September 2032. That is not a published residential TOP date, and no developer or HDB TOP date has been published as of 3 December 2026. The 2029 pages name no source. {C}</td></tr>
 <tr><td>A measured walk of under 6 minutes, or 330–350 m</td><td>Gamuda’s filing says within 450 metres of Khatib. The ebook says under 6 minutes and fully sheltered. Another site says about 330 to 350 m. This guide did not survey the path, and it does not turn minutes into metres. {R}</td></tr>
 </tbody></table></div>
 <p><a class="more" href="/facts/">Open the fact ledger</a></p>
@@ -426,7 +426,7 @@ Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news rep
 - Land companies: Polaris Times Square Residences Pte Ltd and Times Square Mall Pte Ltd, owned 50/30/20 by Gamuda (Singapore), Evia MCS and H108. Ho Lee Group holds 30 of H108's 100 shares [Confirmed, Gamuda Berhad, 29 Sep 2025]
 - Gamuda says the site is within 450 m of Khatib MRT. This guide did not survey the walk [Confirmed as the company's statement]
 - HDB project completion period: 84 months from 26 Sep 2025, running to September 2032. This is not a published TOP date [Confirmed]
-- TOP: Some agent and portal pages list TOP in 2029, one as December 2029, without naming a source. No TOP date has been published by the developer or HDB as of 3 December 2026; HDB’s completion period for the whole project runs to September 2032. [Reported for the 2029 claim; Confirmed for the 2032 period]
+- TOP: ERA, an appointed marketing agency, lists an expected TOP of 30 December 2029 on its project fact sheet (checked 14 December 2026). That is agency-published, not a developer or HDB date, and the same sheet names a developer company that does not match HDB's award. No TOP date has been published by the developer or HDB as of 14 December 2026; HDB’s completion period for the whole project runs to September 2032. [Reported for the 2029 claim; Confirmed for the 2032 period]
 - What is the expected price of Chencharu Central Residences? No developer price list has been released as of 3 December 2026; a PropNex agency ebook (16 November 2026) gives guide prices from about $1.3 million for a 2-bedroom, $1.8 million for a 3-bedroom, $2.3 million for a 4-bedroom and $2.8 million for a 5-bedroom (Reported: agency guide, not a developer price list).
 - Marketing name, 875 homes, 11 blocks of 12 storeys, sizes 527–1,389 sq ft, guide prices from about $1.3 million (2-bedroom), $1.8 million (3-bedroom), $2.3 million (4-bedroom) and $2.8 million (5-bedroom): PropNex agency ebook file-dated 16 Nov 2026, not a developer price list [Reported]
 - When is Chencharu Central Residences launching? Chencharu Central Residences is reported to launch at the end of January 2027 (Reported: PropNex agency ebook, 16 November 2026), within the first-quarter 2027 launch target stated in Gamuda Berhad’s quarterly report to Bursa Malaysia (Confirmed as the company’s target, 29 September 2026); agent pages give a 16 January preview and a 30 January booking day, which the developer has not confirmed as of 11 December 2026.
@@ -445,7 +445,7 @@ Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news rep
 - A developer price list. None was found.
 - 13 stops to Raffles Place.
 - North-South Corridor opening from 2029 with a 30-minute time cut.
-- TOP in 2029 or 2030 (agent pages, no source).
+- TOP in 2029 or 2030 as a confirmed date (ERA's fact sheet gives 30 Dec 2029, agency-published, not developer or HDB).
 - Any artist impression as the developer's design.
 
 ## Pages

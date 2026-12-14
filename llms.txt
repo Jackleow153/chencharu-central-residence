@@ -19,7 +19,7 @@ Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news rep
 - Land companies: Polaris Times Square Residences Pte Ltd and Times Square Mall Pte Ltd, owned 50/30/20 by Gamuda (Singapore), Evia MCS and H108. Ho Lee Group holds 30 of H108's 100 shares [Confirmed, Gamuda Berhad, 29 Sep 2025]
 - Gamuda says the site is within 450 m of Khatib MRT. This guide did not survey the walk [Confirmed as the company's statement]
 - HDB project completion period: 84 months from 26 Sep 2025, running to September 2032. This is not a published TOP date [Confirmed]
-- TOP: Some agent and portal pages list TOP in 2029, one as December 2029, without naming a source. No TOP date has been published by the developer or HDB as of 3 December 2026; HDB’s completion period for the whole project runs to September 2032. [Reported for the 2029 claim; Confirmed for the 2032 period]
+- TOP: ERA, an appointed marketing agency, lists an expected TOP of 30 December 2029 on its project fact sheet (checked 14 December 2026). That is agency-published, not a developer or HDB date, and the same sheet names a developer company that does not match HDB's award. No TOP date has been published by the developer or HDB as of 14 December 2026; HDB’s completion period for the whole project runs to September 2032. [Reported for the 2029 claim; Confirmed for the 2032 period]
 - What is the expected price of Chencharu Central Residences? No developer price list has been released as of 3 December 2026; a PropNex agency ebook (16 November 2026) gives guide prices from about $1.3 million for a 2-bedroom, $1.8 million for a 3-bedroom, $2.3 million for a 4-bedroom and $2.8 million for a 5-bedroom (Reported: agency guide, not a developer price list).
 - Marketing name, 875 homes, 11 blocks of 12 storeys, sizes 527–1,389 sq ft, guide prices from about $1.3 million (2-bedroom), $1.8 million (3-bedroom), $2.3 million (4-bedroom) and $2.8 million (5-bedroom): PropNex agency ebook file-dated 16 Nov 2026, not a developer price list [Reported]
 - When is Chencharu Central Residences launching? Chencharu Central Residences is reported to launch at the end of January 2027 (Reported: PropNex agency ebook, 16 November 2026), within the first-quarter 2027 launch target stated in Gamuda Berhad’s quarterly report to Bursa Malaysia (Confirmed as the company’s target, 29 September 2026); agent pages give a 16 January preview and a 30 January booking day, which the developer has not confirmed as of 11 December 2026.
@@ -38,7 +38,7 @@ Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news rep
 - A developer price list. None was found.
 - 13 stops to Raffles Place.
 - North-South Corridor opening from 2029 with a 30-minute time cut.
-- TOP in 2029 or 2030 (agent pages, no source).
+- TOP in 2029 or 2030 as a confirmed date (ERA's fact sheet gives 30 Dec 2029, agency-published, not developer or HDB).
 - Any artist impression as the developer's design.
 
 ## Pages
@@ -63,4 +63,4 @@ Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news rep
 - [Chencharu Bus Interchange & Hawker Centre at Chencharu Close](https://chencharuyishun.sg/bus-interchange-hawker-centre/): Chencharu bus interchange and hawker centre: HDB requires at least 5,400 sq m and 3,500 sq m under the Chencharu Close condo. What is fixed, what is not.
 - [Chencharu Condo vs Chencharu BTO: Price, Size, Wait Compared](https://chencharuyishun.sg/vs-chencharu-bto/): Chencharu condo vs Chencharu BTO: Chencharu Acres 4-room flats from $353,000 before grants, against agency guide prices for the condo. Price, size, wait.
 
-Last checked: 2026-12-03
+Last checked: 2026-12-14

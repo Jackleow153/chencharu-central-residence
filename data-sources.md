@@ -51,3 +51,7 @@ When a figure changes: update `ops/chencharu_pages.py` (and `ops/build-chencharu
 ## 2026-12-14
 - Showflat: "one agent page" → several agency pages (Huttons page 15 Nov 2026; allurehomes.sg, checked 14 Dec 2026) say Yishun Ring Road, opposite Wisteria Mall. No developer-published address. Reported.
 - Unit count: Stacked Homes lists 876 homes, alongside HDB's about 875 and Evia's about 860 (BT, Sep 2025). No developer final count. Reported.
+- 2026-12-14 (round 2): TOP. ERA's project fact sheet (https://chencharu-close-gls.eraprojects.sg/fact-sheet, checked 14 Dec 2026) lists "Expected Date Of TOP 30/12/2029" and names ERA as the appointed marketing agency; the same sheet names the developer as "Polaris Times Square Residences", which does not match HDB's award. Shown as agency-published (Reported), alongside HDB's completion period to Sep 2032.
+- Units: correction. "Stacked Homes lists 876" was not verified and is removed. Housing developer's licence C1561 (issued 30 Sep 2026, 876 units of flat/apartment with commercial) as quoted by TeeCo (https://teeco.sg/yishun/chencharu/gls-chencharu-close/) and repeated on another agency page; licence record itself not seen. Reported.
+- FAQ and home showflat lines aligned: several agency pages, Yishun Ring Road opposite Wisteria Mall, TBC.
+- Still on hold: PropNex as appointed agency. ERA's own site names ERA as "the appointed marketing agency" only.
