@@ -107,7 +107,7 @@ f'''<section><h2>The nine reported types</h2>
 <ul>
 <li>There is no plan, no bay window note, no balcony, no facing, and no stack.</li>
 <li>The 3-bedroom Premium starts at 797 sq ft, which is smaller than the 807 sq ft 3-bedroom. “Premium” here is a name in the ebook, not a proven larger layout.</li>
-<li>HDB’s own estimate was about 875 homes, and HDB said the number the developer builds may vary. In September 2025 Evia’s managing partner told The Business Times the proposal was about 860 apartments. {R}</li>
+<li>HDB’s own estimate was about 875 homes, and HDB said the number the developer builds may vary. In September 2025 Evia’s managing partner told The Business Times the proposal was about 860 apartments, and Stacked Homes lists 876. The developer has not published a final count. {R}</li>
 <li>The ebook’s illustrations are artists’ impressions. The file says they are not the final product.</li>
 </ul>
 <p>When a developer brochure exists, check three things before the price: the strata area against this table, which rooms are in the strata area, and whether the study has a window.</p>
@@ -186,15 +186,15 @@ f'''<section><h2>Stops you can count</h2>
 
 PAGES.append(("/showflat/",
 "Chencharu Central Residences Showflat: Location & Preview",
-"Chencharu Central Residences showflat: no confirmed address as of 18 Nov 2026. One agent page says Yishun Ring Road, near Wisteria Mall, and marks it TBC.",
+"Chencharu Central Residences showflat: no developer address as of 14 Dec 2026. Several agency pages say Yishun Ring Road, opposite Wisteria Mall, TBC.",
 "Showflat",
 article("Showflat", "Chencharu Central Residences showflat: there is no confirmed address yet.",
-"<strong>The PropNex ebook does not name a gallery, a road, or an appointment date.</strong> One Huttons page, updated 15 November 2026, says a showflat along Yishun Ring Road opposite Wisteria Mall, and marks both the address and the dates TBC.",
+"<strong>The PropNex ebook does not name a gallery, a road, or an appointment date.</strong> Several agency pages now say a showflat along Yishun Ring Road opposite Wisteria Mall: a Huttons page updated 15 November 2026 marks the address and dates TBC, and allurehomes.sg repeats it. None cites a developer-published address.",
 f'''<section><h2>What is actually said</h2>
 <div class="tbl"><table class="ledger"><tbody>
 <tr><th scope="row">PropNex ebook, 16 Nov 2026</th><td>No showflat street. Launching end of January 2027. {R}</td></tr>
 <tr><th scope="row">lihyuan.com, updated 15 Nov 2026</th><td>Yishun Ring Road, opposite Wisteria Mall. Preview 16 January 2027 and booking day 30 January 2027, both marked TBC. {R}</td></tr>
-<tr><th scope="row">TeeCo, October 2026</th><td>Preview start estimated 16 January 2027. Prices not announced. {R}</td></tr>
+<tr><th scope="row">allurehomes.sg, checked 14 Dec 2026</th><td>Yishun Ring Road, opposite Wisteria Mall, about 1.6 km east of the site. Preview 16 to 26 January 2027, booking day 30 January 2027. Says the expected TOP has not been announced. {R}</td></tr> <tr><th scope="row">TeeCo, October 2026</th><td>Preview start estimated 16 January 2027. Prices not announced. {R}</td></tr>
 <tr><th scope="row">PropertyNet, 13 Nov 2026</th><td>Preview date not announced. {R}</td></tr>
 </tbody></table></div>
 <p>Since late November 2026 many more agent pages repeat a 16 January preview and a 30 January booking day. None cites the developer, HDB or a news report, so this guide still does not treat 16 January as confirmed. {R}</p>
