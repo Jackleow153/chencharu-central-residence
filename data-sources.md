@@ -62,3 +62,6 @@ When a figure changes: update `ops/chencharu_pages.py` (and `ops/build-chencharu
 - Hawker centre 40 stalls and air-conditioned bus interchange: Reported (ebook only) → Confirmed (same report, section 4(b)(iii)). About 720 seats stays Reported.
 - Name: the same report calls the integrated development "Chencharu Central" (the 29 Sep 2026 report said "Chencharu Close"). Added to name status; condo name "Chencharu Central Residences" still Reported, no rename.
 - Homes: the report says the development "comprises 875 residential units" (29 Sep report: "up to 875"). Noted on home and ledger; status stays Reported (see ops/flags.md).
+
+## 2026-12-16
+- Approvals: Gamuda Berhad's 1QFY27 investors' briefing (PDF created 15 Dec 2026, https://gamuda.listedcompany.com/misc/qr/Q127briefing.pdf, "Key updates: Properties") says "Central Park Hanoi and Chencharu Central in Singapore have cleared key regulatory requirements and remain on track for their Mar-27 launches", and that the two largest FY27 launches are in Hanoi and Singapore (82% of the RM9.7b pipeline in 2H FY27). Added as Confirmed (the company's statement) to /launch-date/, /news/, /facts/, llms.txt, llms-full.txt. Approvals not named; no unit count, price or preview date in the briefing.

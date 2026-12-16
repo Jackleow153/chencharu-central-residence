@@ -11,9 +11,9 @@ CSS_V = "0"
 UPDATED = "2026-12-15"          # site-wide facts check (llms.txt, facts.json); page bylines use MODIFIED per page
 PUBLISHED = "2026-11-18"
 # dateModified / sitemap lastmod per page: bump only when that page's content materially changes (CLAUDE.md section 6)
-MODIFIED = {"/": "2026-12-15", "/price/": "2026-12-03", "/facts/": "2026-12-15", "/faq/": "2026-12-15",
+MODIFIED = {"/": "2026-12-15", "/price/": "2026-12-03", "/facts/": "2026-12-16", "/faq/": "2026-12-15",
             "/location/": "2026-12-15", "/bus-interchange-hawker-centre/": "2026-12-15", "/vs-chencharu-bto/": "2026-11-25",
-            "/launch-date/": "2026-12-15", "/news/": "2026-12-15", "/showflat/": "2026-12-14", "/facilities/": "2026-12-15",
+            "/launch-date/": "2026-12-16", "/news/": "2026-12-16", "/showflat/": "2026-12-14", "/facilities/": "2026-12-15",
             "/register/": "2026-11-21", "/floor-plans/": "2026-12-14", "/review/": "2026-12-06",
             "/privacy/": "2026-11-22"}
 INDEXNOW_KEY = "5d0c7a91e4b24f3c8a6e2b17f9d4c380"
@@ -436,6 +436,7 @@ Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news rep
 - Gamuda Land's project page (gamudaland.com.my, checked 25 Nov 2026), titled "Chencharu Central": up to 875 residential units, 12,600 sq m of commercial space, "5-minutes to Khatib MRT" (mode not stated), an integrated bus interchange, and a BCA Green Mark Platinum Super Low Energy (SLE) rating. No BCA certificate for the project found by this guide [Confirmed as the company's statement]
 - LTA, September 2026: North-South Corridor viaduct phases from 2029; tunnel from Lentor to the ECP from 2031. A 30-minute claim is not used [Confirmed]
 - Gamuda Berhad quarterly report to Bursa Malaysia, 15 Dec 2026, quarter ended 31 Oct 2026 (https://gamuda.listedcompany.com/misc/qr/quarterly_report_20261031.pdf): "the Singapore Chencharu Central project in March 2027" among upcoming launches, within its Q1 2027 target; 875 residential units, about 12,600 sq m of retail space, a 40-stall hawker centre and an integrated air-conditioned bus interchange, within walking distance of Khatib MRT [Confirmed as the company's statement; a target, not a sales date]
+- Gamuda Berhad 1QFY27 investors' briefing, 15 Dec 2026 (https://gamuda.listedcompany.com/misc/qr/Q127briefing.pdf): Chencharu Central has "cleared key regulatory requirements" and remains on track for its March 2027 launch; approvals not named [Confirmed, as the company's statement]
 - Showflat address: not in the ebook [Reported]
 - Chencharu precinct: about 70 hectares, about 10,000 homes by 2040, at least 80% public housing. Chencharu Link is a 400-metre bus-only road. The bungalow at 50 Bah Soon Pah Road is to be adapted for community use in a new park [Confirmed, CNA, 12 Jun 2024, quoting HDB]
 - HDB had launched four BTO projects by 11 Dec 2025, about 3 applications per flat. First project about 1,270 homes. Chencharu Vines and Chencharu Green together 1,531 flats [Confirmed]. Chencharu Acres launched in the November 2026 exercise [Confirmed, CNA, 4 Nov 2026]. Grove at 826 flats and Acres at 1,582 flats are project write-ups [Reported]. The ebook total of about 5,200 flats is not used
