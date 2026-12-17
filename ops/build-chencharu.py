@@ -11,9 +11,9 @@ CSS_V = "0"
 UPDATED = "2026-12-15"          # site-wide facts check (llms.txt, facts.json); page bylines use MODIFIED per page
 PUBLISHED = "2026-11-18"
 # dateModified / sitemap lastmod per page: bump only when that page's content materially changes (CLAUDE.md section 6)
-MODIFIED = {"/": "2026-12-15", "/price/": "2026-12-03", "/facts/": "2026-12-16", "/faq/": "2026-12-15",
-            "/location/": "2026-12-15", "/bus-interchange-hawker-centre/": "2026-12-15", "/vs-chencharu-bto/": "2026-11-25",
-            "/launch-date/": "2026-12-16", "/news/": "2026-12-16", "/showflat/": "2026-12-14", "/facilities/": "2026-12-15",
+MODIFIED = {"/": "2026-12-15", "/price/": "2026-12-03", "/facts/": "2026-12-17", "/faq/": "2026-12-17",
+            "/location/": "2026-12-17", "/bus-interchange-hawker-centre/": "2026-12-15", "/vs-chencharu-bto/": "2026-11-25",
+            "/launch-date/": "2026-12-16", "/news/": "2026-12-17", "/showflat/": "2026-12-14", "/facilities/": "2026-12-15",
             "/register/": "2026-11-21", "/floor-plans/": "2026-12-14", "/review/": "2026-12-06",
             "/privacy/": "2026-11-22"}
 INDEXNOW_KEY = "5d0c7a91e4b24f3c8a6e2b17f9d4c380"
@@ -409,7 +409,7 @@ def main():
 
 > Independent English guide to the mixed-use project marketed as Chencharu Central Residences at Chencharu Close, Yishun, District 27. Not the developer. No developer price list as of 3 December 2026. Written by Jack Leow, CEA R074023I, PropNex Realty Pte Ltd (Licence L3008022J).
 
-Name status: "Chencharu Central Residences" is the marketing name in use. It is Reported, not yet confirmed by the developer, HDB or a Gamuda filing. Gamuda Land, one of the three developer groups, lists the project as "Chencharu Central" (no "Residences") on its developments page, checked 25 Nov 2026, and Gamuda Berhad's quarterly report to Bursa Malaysia of 15 Dec 2026 uses "Chencharu Central" for the integrated development [Confirmed as the company's usage].
+Name status: "Chencharu Central Residences" is the marketing name in use. It is Reported, not yet confirmed by the developer, HDB or a Gamuda filing. Gamuda Land, one of the three developer groups, lists the project as "Chencharu Central" (no "Residences") on its developments page, checked 25 Nov 2026, and Gamuda Berhad's quarterly report to Bursa Malaysia of 15 Dec 2026 uses "Chencharu Central" for the integrated development [Confirmed as the company's usage]. EdgeProp (editorial, 17 Dec 2026) calls the private homes "Chencharu Central Residences"; press usage, not a developer confirmation [Reported].
 Also known as: {AKA}.
 
 Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news report), Reported (agency guide or one third-party report) or Estimate (arithmetic or an analyst comment).
