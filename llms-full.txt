@@ -2,7 +2,7 @@
 
 > Independent English guide to the mixed-use project marketed as Chencharu Central Residences at Chencharu Close, Yishun, District 27. Not the developer. No developer price list as of 3 December 2026. Written by Jack Leow, CEA R074023I, PropNex Realty Pte Ltd (Licence L3008022J).
 
-Name status: "Chencharu Central Residences" is the marketing name in use. It is Reported, not yet confirmed by the developer, HDB or a Gamuda filing. Gamuda Land, one of the three developer groups, lists the project as "Chencharu Central" (no "Residences") on its developments page, checked 25 Nov 2026, and Gamuda Berhad's quarterly report to Bursa Malaysia of 15 Dec 2026 uses "Chencharu Central" for the integrated development [Confirmed as the company's usage]. EdgeProp (editorial, 17 Dec 2026) calls the private homes "Chencharu Central Residences"; press usage, not a developer confirmation [Reported].
+Name status: "Chencharu Central Residences" is Confirmed under this guide's two-source rule: two reputable press sources, EdgeProp (editorial, 17 Dec 2026) and Stacked Homes (editorial, 17 Dec 2026), use it for the condo. The developer, HDB and Gamuda's filings have not yet published the full name. Gamuda Land, one of the three developer groups, lists the project as "Chencharu Central" (no "Residences") on its developments page, checked 25 Nov 2026, and Gamuda Berhad's quarterly report to Bursa Malaysia of 15 Dec 2026 uses "Chencharu Central" for the integrated development [Confirmed as the company's usage]. Sources: EdgeProp https://www.edgeprop.sg/property-news/new-estate-mature-town-what-chencharus-new-integrated-development-could-mean-yishun-homebuyers ; Stacked Homes https://stackedhomes.com/24-new-condos-launch-singapore/ . If the developer publishes a different name, this guide will switch and keep "Chencharu Central Residences" as an alias.
 Also known as: Chencharu Central, Chencharu Close GLS, Chencharu Close condo, Chencharu Close Residences, Chencharu condo, Chencharu Close Residence, Chencharu integrated development, Khatib integrated condo, Khatib new launch condo, Chencharu Grand Residences and Yishun new launch 2027.
 
 Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news report), Reported (agency guide or one third-party report) or Estimate (arithmetic or an analyst comment).
@@ -65,7 +65,7 @@ Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news rep
 - [Chencharu Bus Interchange & Hawker Centre at Chencharu Close](https://chencharuyishun.sg/bus-interchange-hawker-centre/): Chencharu bus interchange and hawker centre: HDB requires at least 5,400 sq m and 3,500 sq m under the Chencharu Close condo. What is fixed, what is not.
 - [Chencharu Condo vs Chencharu BTO: Price, Size, Wait Compared](https://chencharuyishun.sg/vs-chencharu-bto/): Chencharu condo vs Chencharu BTO: Chencharu Acres 4-room flats from $353,000 before grants, against agency guide prices for the condo. Price, size, wait.
 
-Last checked: 2026-12-15
+Last checked: 2026-12-19
 
 # Full text of every page
 
@@ -98,7 +98,7 @@ Every figure labelled · CEA R074023I (https://eservices.cea.gov.sg/aceas/public
 
 Key facts, checked 3 December 2026
 
-Name | Chencharu Central Residences, the marketing name in use. Gamuda Land, one of the developers, lists the project as “Chencharu Central” on its website (checked 25 November 2026), and Gamuda Berhad’s quarterly report of 15 December 2026 uses the same name for the development. The condo’s full name is not yet confirmed. [Reported]
+Name | Chencharu Central Residences, the marketing name in use. Gamuda Land, one of the developers, lists the project as “Chencharu Central” on its website (checked 25 November 2026), and Gamuda Berhad’s quarterly report of 15 December 2026 uses the same name for the development. EdgeProp and Stacked Homes (both 17 December 2026) use “Chencharu Central Residences” for the condo: Confirmed under this guide’s two-source rule, though the developer has not yet published the name itself. [Confirmed]
 
 Also known as | Chencharu Central, Chencharu Close GLS, Chencharu Close condo, Chencharu Close Residences, Chencharu condo, Chencharu Close Residence, Chencharu integrated development, Khatib integrated condo, Khatib new launch condo, Chencharu Grand Residences and Yishun new launch 2027.
 
@@ -473,6 +473,8 @@ By Jack Leow, CEA R074023I · Last checked 3 December 2026
 
 15 Dec 2026Gamuda’s investors’ briefing: approvals cleared Gamuda Berhad’s first-quarter FY2027 investors’ briefing (https://gamuda.listedcompany.com/misc/qr/Q127briefing.pdf) says Chencharu Central has “cleared key regulatory requirements” and remains “on track” for its March 2027 launch, one of Gamuda’s two largest launches this financial year. It does not say which approvals, and it gives no preview, booking date or price. [Confirmed]
 
+17 Dec 2026Stacked Homes: expected in January A Stacked Homes article (17 Dec 2026) (https://stackedhomes.com/24-new-condos-launch-singapore/) says Chencharu Central Residences “is expected to launch” in January, ahead of One Chuan Grove in February. It gives no date or source, and it is earlier than the March 2027 in Gamuda’s latest filing. [Reported]
+
 End Jan 2027Ebook launch window Earlier than the March 2027 month in Gamuda’s latest report. Not a published developer sales date. [Reported]
 
 Sep 2032End of HDB’s 84-month completion period Counted from acceptance on 26 September 2025. This is the contractual period for the project, not a residential TOP date. No TOP was found on the HDB award page. [Confirmed]
@@ -680,12 +682,12 @@ Fact ledger
 
 ### Chencharu Central Residences fact ledger: a row without a second source stays Reported.
 
-The name Chencharu Central Residences is Reported, not confirmed. What is confirmed: HDB sold the 99-year leasehold site on 26 September 2025 for $1,012,588,989.89, about $980 psf ppr. Confirmed means HDB, LTA, Gamuda’s exchange announcement, or a named article in The Business Times. The PropNex ebook is an agency guide. Its figures stay Reported even where other agent sites repeat them.
+The name Chencharu Central Residences is now Confirmed by two reputable press sources (17 December 2026), though the developer has not published it yet. Also confirmed: HDB sold the 99-year leasehold site on 26 September 2025 for $1,012,588,989.89, about $980 psf ppr. Confirmed means HDB, LTA, Gamuda’s exchange announcement, or a named article in The Business Times. The PropNex ebook is an agency guide. Its figures stay Reported even where other agent sites repeat them.
 By Jack Leow, CEA R074023I · Last checked 3 December 2026
 
 Fact | Status | Source
 
-Project name “Chencharu Central Residences” | [Reported] | Marketing name in the PropNex agency ebook, 16 Nov 2026. Gamuda Land, one of the three developer groups, lists the project as “Chencharu Central” on its own website (checked 25 Nov 2026), without “Residences”. Gamuda Berhad’s quarterly report to Bursa Malaysia, 15 Dec 2026 (https://gamuda.listedcompany.com/misc/qr/quarterly_report_20261031.pdf), also calls the integrated development “Chencharu Central”. An EdgeProp article (17 Dec 2026) (https://www.edgeprop.sg/property-news/new-estate-mature-town-what-chencharus-new-integrated-development-could-mean-yishun-homebuyers) calls the private homes “Chencharu Central Residences”. The condo’s full name is not yet confirmed by the developer, HDB or a Gamuda filing. Also used: Chencharu Central, Chencharu Close GLS, Chencharu Close condo, Chencharu Close Residences, Chencharu condo, Chencharu Close Residence, Chencharu integrated development, Khatib integrated condo, Khatib new launch condo, Chencharu Grand Residences and Yishun new launch 2027. “Chencharu Grand Residences” appears on an agent marketing site; the developer has not used it
+Project name “Chencharu Central Residences” | [Confirmed] | First seen as the marketing name in the PropNex agency ebook, 16 Nov 2026. Gamuda Land, one of the three developer groups, lists the project as “Chencharu Central” on its own website (checked 25 Nov 2026), without “Residences”. Gamuda Berhad’s quarterly report to Bursa Malaysia, 15 Dec 2026 (https://gamuda.listedcompany.com/misc/qr/quarterly_report_20261031.pdf), also calls the integrated development “Chencharu Central”. An EdgeProp article (17 Dec 2026) (https://www.edgeprop.sg/property-news/new-estate-mature-town-what-chencharus-new-integrated-development-could-mean-yishun-homebuyers) calls the private homes “Chencharu Central Residences”, and a Stacked Homes article (17 Dec 2026) (https://stackedhomes.com/24-new-condos-launch-singapore/) uses the same name. Two reputable sources, so Confirmed under this guide’s rule; the developer, HDB and Gamuda’s filings have not yet published the full name. Also used: Chencharu Central, Chencharu Close GLS, Chencharu Close condo, Chencharu Close Residences, Chencharu condo, Chencharu Close Residence, Chencharu integrated development, Khatib integrated condo, Khatib new launch condo, Chencharu Grand Residences and Yishun new launch 2027. “Chencharu Grand Residences” appears on an agent marketing site; the developer has not used it
 
 Tenure: 99-year leasehold | [Confirmed] | Gamuda Berhad, 29 Sep 2025 (https://gamuda.listedcompany.com/news.html/id/2580621); HDB’s sold-sites record (https://www.hdb.gov.sg/-/media/business-partners/land-developers-and-land-users/buying-land-land-sales/sites-sold-by-hdb/Mix-Residential-Site-Sold-14-Jan-2026.pdf)
 
@@ -780,7 +782,7 @@ What is the tenure?
 99-year leasehold. The lease starts when the government receives the full land price, and it excludes the bus interchange and hawker centre land. [Confirmed]
 
 Is it called anything else?
-Chencharu Central Residences is the marketing name in use, and the developer has not confirmed it yet. Gamuda Land, one of the three developer groups, lists the project as “Chencharu Central” on its own website, without “Residences”. [Confirmed] EdgeProp’s 17 December 2026 article uses “Chencharu Central Residences” for the private homes; that is press usage, not a developer confirmation. [Reported] Also known as Chencharu Central, Chencharu Close GLS, Chencharu Close condo, Chencharu Close Residences, Chencharu condo, Chencharu Close Residence, Chencharu integrated development, Khatib integrated condo, Khatib new launch condo, Chencharu Grand Residences and Yishun new launch 2027. “Chencharu Grand Residences” appears on an agent marketing site; the developer has not used that name either. [Reported]
+Chencharu Central Residences is the name used by two reputable press sources, EdgeProp and Stacked Homes (both 17 December 2026), so this guide now treats it as Confirmed; the developer has not published it yet. Gamuda Land, one of the three developer groups, lists the project as “Chencharu Central” on its own website, without “Residences”. [Confirmed] Also known as Chencharu Central, Chencharu Close GLS, Chencharu Close condo, Chencharu Close Residences, Chencharu condo, Chencharu Close Residence, Chencharu integrated development, Khatib integrated condo, Khatib new launch condo, Chencharu Grand Residences and Yishun new launch 2027. “Chencharu Grand Residences” appears on an agent marketing site; the developer has not used that name either. [Reported]
 
 Is there a new launch condo near Khatib MRT?
 Yes. This project at Chencharu Close is within 450 metres of Khatib MRT (NS14), according to Gamuda’s filing. [Confirmed] Gamuda targets its launch for March 2027. [Confirmed] See the location page.
@@ -855,6 +857,8 @@ Updates
 
 As of 15 December 2026 there is still no developer price list, no official floor plan and no confirmed showflat address.
 By Jack Leow, CEA R074023I · Last checked 3 December 2026
+
+17 Dec 2026Stacked Homes also uses “Chencharu Central Residences”, expects a January launch A Stacked Homes article on 2027 launches (17 Dec 2026) (https://stackedhomes.com/24-new-condos-launch-singapore/) says “Chencharu Central Residences is expected to launch” in January, followed by One Chuan Grove in February. With EdgeProp the same day, that is two reputable sources for the name, so this guide now labels it Confirmed (the developer has not published it yet). [Confirmed] The January timing is earlier than the March 2027 in Gamuda’s 15 December filing and gives no date or source. [Reported]
 
 17 Dec 2026EdgeProp uses the name “Chencharu Central Residences” An EdgeProp article (17 Dec 2026) (https://www.edgeprop.sg/property-news/new-estate-mature-town-what-chencharus-new-integrated-development-could-mean-yishun-homebuyers) on what the integrated development means for Yishun buyers calls the private homes “Chencharu Central Residences”, with up to 875 homes (its estimate) above a bus interchange, hawker centre and shops, a 1Q2027 launch and Khatib MRT “within a 10-minute walk”. It gives no price, preview date or developer statement. The name stays Reported until the developer, HDB or a second reputable source confirms it. [Reported]
 

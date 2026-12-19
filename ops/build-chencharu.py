@@ -8,12 +8,12 @@ import re
 ROOT = Path(__file__).resolve().parents[1]   # repo root; this script lives in ops/ (never served)
 HOST = "https://chencharuyishun.sg"
 CSS_V = "0"
-UPDATED = "2026-12-15"          # site-wide facts check (llms.txt, facts.json); page bylines use MODIFIED per page
+UPDATED = "2026-12-19"          # site-wide facts check (llms.txt, facts.json); page bylines use MODIFIED per page
 PUBLISHED = "2026-11-18"
 # dateModified / sitemap lastmod per page: bump only when that page's content materially changes (CLAUDE.md section 6)
-MODIFIED = {"/": "2026-12-15", "/price/": "2026-12-03", "/facts/": "2026-12-17", "/faq/": "2026-12-17",
+MODIFIED = {"/": "2026-12-19", "/price/": "2026-12-03", "/facts/": "2026-12-19", "/faq/": "2026-12-19",
             "/location/": "2026-12-17", "/bus-interchange-hawker-centre/": "2026-12-15", "/vs-chencharu-bto/": "2026-11-25",
-            "/launch-date/": "2026-12-16", "/news/": "2026-12-17", "/showflat/": "2026-12-14", "/facilities/": "2026-12-15",
+            "/launch-date/": "2026-12-19", "/news/": "2026-12-19", "/showflat/": "2026-12-14", "/facilities/": "2026-12-15",
             "/register/": "2026-11-21", "/floor-plans/": "2026-12-14", "/review/": "2026-12-06",
             "/privacy/": "2026-11-22"}
 INDEXNOW_KEY = "5d0c7a91e4b24f3c8a6e2b17f9d4c380"
@@ -87,7 +87,7 @@ def faq_ld(body):
 PROJECT_LD = {
     "@type": ["ApartmentComplex", "Residence"], "@id": HOST + "/#project",
     "name": "Chencharu Central Residences", "alternateName": ALIASES,
-    "description": ("Reported marketing name for the condo, not yet confirmed by the developer (Gamuda lists the development as Chencharu Central), for the 99-year leasehold mixed-use development "
+    "description": ("Name of the condo as used by two reputable press sources (EdgeProp and Stacked Homes, 17 December 2026); the developer has not yet published it, and Gamuda lists the development as Chencharu Central. For the 99-year leasehold mixed-use development "
                     "at Chencharu Close, Yishun (District 27), Singapore. HDB awarded the site on 26 September 2025 to Evia MCS, "
                     "Gamuda (Singapore) and H108. Homes are planned above a bus interchange, a hawker centre and shops, within "
                     "450 m of Khatib MRT (NS14). HDB estimated about 875 homes; the developer has not confirmed a number."),
@@ -299,7 +299,7 @@ HOME = f'''
 </div>
 <p class="trust"><span>Every figure labelled</span><span><a href="https://eservices.cea.gov.sg/aceas/public-register/" rel="noopener">CEA R074023I</a></span><span>PropNex Realty Pte Ltd</span><span>No countdown, no popup</span></p>
 <div class="tbl keyfacts"><table class="ledger"><caption>Key facts, checked {CHECKED}</caption><tbody>
-<tr><th scope="row">Name</th><td>Chencharu Central Residences, the marketing name in use. Gamuda Land, one of the developers, lists the project as “Chencharu Central” on its website (checked 25 November 2026), and Gamuda Berhad’s quarterly report of 15 December 2026 uses the same name for the development. The condo’s full name is not yet confirmed. {R}</td></tr>
+<tr><th scope="row">Name</th><td>Chencharu Central Residences, the marketing name in use. Gamuda Land, one of the developers, lists the project as “Chencharu Central” on its website (checked 25 November 2026), and Gamuda Berhad’s quarterly report of 15 December 2026 uses the same name for the development. EdgeProp and Stacked Homes (both 17 December 2026) use “Chencharu Central Residences” for the condo: Confirmed under this guide’s two-source rule, though the developer has not yet published the name itself. {C}</td></tr>
 <tr><th scope="row">Also known as</th><td>{AKA}.</td></tr>
 <tr><th scope="row">Tenure</th><td>99-year leasehold. The lease excludes the bus interchange and hawker centre land. {C}</td></tr>
 <tr><th scope="row">Land price</th><td>$1,012,588,989.89, about $980 psf ppr, awarded by HDB on 26 September 2025. {C}</td></tr>
@@ -409,7 +409,7 @@ def main():
 
 > Independent English guide to the mixed-use project marketed as Chencharu Central Residences at Chencharu Close, Yishun, District 27. Not the developer. No developer price list as of 3 December 2026. Written by Jack Leow, CEA R074023I, PropNex Realty Pte Ltd (Licence L3008022J).
 
-Name status: "Chencharu Central Residences" is the marketing name in use. It is Reported, not yet confirmed by the developer, HDB or a Gamuda filing. Gamuda Land, one of the three developer groups, lists the project as "Chencharu Central" (no "Residences") on its developments page, checked 25 Nov 2026, and Gamuda Berhad's quarterly report to Bursa Malaysia of 15 Dec 2026 uses "Chencharu Central" for the integrated development [Confirmed as the company's usage]. EdgeProp (editorial, 17 Dec 2026) calls the private homes "Chencharu Central Residences"; press usage, not a developer confirmation [Reported].
+Name status: "Chencharu Central Residences" is Confirmed under this guide's two-source rule: two reputable press sources, EdgeProp (editorial, 17 Dec 2026) and Stacked Homes (editorial, 17 Dec 2026), use it for the condo. The developer, HDB and Gamuda's filings have not yet published the full name. Gamuda Land, one of the three developer groups, lists the project as "Chencharu Central" (no "Residences") on its developments page, checked 25 Nov 2026, and Gamuda Berhad's quarterly report to Bursa Malaysia of 15 Dec 2026 uses "Chencharu Central" for the integrated development [Confirmed as the company's usage]. Sources: EdgeProp https://www.edgeprop.sg/property-news/new-estate-mature-town-what-chencharus-new-integrated-development-could-mean-yishun-homebuyers ; Stacked Homes https://stackedhomes.com/24-new-condos-launch-singapore/ . If the developer publishes a different name, this guide will switch and keep "Chencharu Central Residences" as an alias.
 Also known as: {AKA}.
 
 Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news report), Reported (agency guide or one third-party report) or Estimate (arithmetic or an analyst comment).
@@ -472,7 +472,7 @@ Each fact is labelled Confirmed (HDB, LTA, a company filing, or a named news rep
         '"gfaMaxSqmFiling":96007,"gfaMaxSqmAwardNoteQuoted":96008,'
         '"jvShares":{"Gamuda (Singapore)":50,"Evia MCS":30,"H108":20},'
         '"tenure":{"value":"99-year leasehold","label":"Confirmed"},"blocks":{"value":null,"note":"not yet released by the developer; agency ebook reports 11 blocks of 12 storeys","label":"Reported"},'
-        '"nameStatus":"Reported","aliases":' + __import__("json").dumps(ALIASES) + ','
+        '"nameStatus":"Confirmed (two reputable press sources, 17 Dec 2026; not yet published by the developer)","aliases":' + __import__("json").dumps(ALIASES) + ','
         '"homes":{"value":875,"label":"Reported","alsoReported":860},'
         '"nearestMrt":"Khatib NS14","stopsToRafflesPlace":12,'
         '"launch":{"value":"March 2027","label":"Confirmed","note":"company target, not a sales date","quarterTarget":"Q1 2027","source":"Gamuda Berhad quarterly report to Bursa Malaysia, 15 Dec 2026","agencyReported":{"value":"end January 2027","label":"Reported"}},'
