@@ -7,15 +7,13 @@ import re
 
 ROOT = Path(__file__).resolve().parents[1]   # repo root; this script lives in ops/ (never served)
 HOST = "https://chencharuyishun.sg"
-UPDATED = "2026-12-24"          # site-wide facts check (llms.txt, facts.json); page bylines use MODIFIED per page
+UPDATED = "2026-12-19"          # site-wide facts check (llms.txt, facts.json); page bylines use MODIFIED per page
 PUBLISHED = "2026-11-18"
 # dateModified / sitemap lastmod per page: bump only when that page's content materially changes (CLAUDE.md section 6)
-MODIFIED = {"/": "2026-12-24", "/price/": "2026-12-24", "/facts/": "2026-12-24", "/faq/": "2026-12-24",
-            "/location/": "2026-12-24", "/bus-interchange-hawker-centre/": "2026-12-24", "/vs-chencharu-bto/": "2026-12-24",
-            "/launch-date/": "2026-12-24", "/news/": "2026-12-24", "/showflat/": "2026-12-24", "/facilities/": "2026-12-24",
-            "/register/": "2026-12-24", "/floor-plans/": "2026-12-24", "/review/": "2026-12-24",
-            "/developer/": "2026-12-24", "/schools/": "2026-12-24", "/e-brochure/": "2026-12-24",
-            "/about/": "2026-12-24", "/site-plan/": "2026-12-24",
+MODIFIED = {"/": "2026-12-24", "/price/": "2026-12-03", "/facts/": "2026-12-19", "/faq/": "2026-12-19",
+            "/location/": "2026-12-17", "/bus-interchange-hawker-centre/": "2026-12-15", "/vs-chencharu-bto/": "2026-11-25",
+            "/launch-date/": "2026-12-19", "/news/": "2026-12-19", "/showflat/": "2026-12-14", "/facilities/": "2026-12-15",
+            "/register/": "2026-11-21", "/floor-plans/": "2026-12-14", "/review/": "2026-12-06",
             "/privacy/": "2026-11-22"}
 INDEXNOW_KEY = "5d0c7a91e4b24f3c8a6e2b17f9d4c380"
 ALIASES = ["Chencharu Central", "Chencharu Close GLS", "Chencharu Close condo", "Chencharu Close Residences", "Chencharu condo",
@@ -23,7 +21,7 @@ ALIASES = ["Chencharu Central", "Chencharu Close GLS", "Chencharu Close condo", 
            "Khatib new launch condo", "Chencharu Grand Residences", "Yishun new launch 2027"]
 AKA = ", ".join(ALIASES[:-1]) + " and " + ALIASES[-1]
 GEO = (1.41522, 103.82915)   # OneMap point for Chencharu Close (road), 21 Nov 2026
-CHECKED = "24 December 2026"
+CHECKED = "19 December 2026"
 PHONE = "+65 8062 1538"
 WA = "https://wa.me/6580621538?text=Hi%20Jack%2C%20I%27d%20like%20the%20Chencharu%20Central%20Residences%20price%20list%20and%20floor%20plans%20when%20a%20developer%20list%20is%20out."
 
@@ -361,8 +359,8 @@ def write_page(path, title, desc, crumb, body, current):
     html = html.replace(WA, wa_url(path))
     mod = MODIFIED.get(path, PUBLISHED)
     html = html.replace(f'Last checked <time datetime="{UPDATED}">{CHECKED}</time>', f'Last checked <time datetime="{mod}">{human(mod)}</time>')
-    # The legal line is the facts check. Homepage dateModified matches the 24 Dec 2026
-    # compliance pass: launch target labelled Reported, Key Facts Launch row updated.
+    # The legal line is the facts check. Homepage dateModified is 2026-12-24 because the
+    # suite homepage now carries main's 19 Dec 2026 facts with the enquiry layout.
     legal_checked = CHECKED if path == "/" else human(mod)
     html = html.replace(f'Last checked {UPDATED}.', f'Last checked {legal_checked}.')
     if path in ("/thank-you/", "/404.html"):
