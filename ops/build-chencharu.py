@@ -10,9 +10,9 @@ HOST = "https://chencharuyishun.sg"
 UPDATED = "2026-12-19"          # site-wide facts check (llms.txt, facts.json); page bylines use MODIFIED per page
 PUBLISHED = "2026-11-18"
 # dateModified / sitemap lastmod per page: bump only when that page's content materially changes (CLAUDE.md section 6)
-MODIFIED = {"/": "2026-12-24", "/price/": "2026-12-03", "/facts/": "2026-12-19", "/faq/": "2026-12-19",
-            "/location/": "2026-12-17", "/bus-interchange-hawker-centre/": "2026-12-15", "/vs-chencharu-bto/": "2026-11-25",
-            "/launch-date/": "2026-12-19", "/news/": "2026-12-19", "/showflat/": "2026-12-14", "/facilities/": "2026-12-15",
+MODIFIED = {"/": "2026-12-24", "/price/": "2026-12-03", "/facts/": "2026-12-19", "/faq/": "2026-12-24",
+            "/location/": "2026-12-24", "/bus-interchange-hawker-centre/": "2026-12-15", "/vs-chencharu-bto/": "2026-11-25",
+            "/launch-date/": "2026-12-19", "/news/": "2026-12-24", "/showflat/": "2026-12-14", "/facilities/": "2026-12-15",
             "/register/": "2026-11-21", "/floor-plans/": "2026-12-14", "/review/": "2026-12-06",
             "/privacy/": "2026-11-22"}
 INDEXNOW_KEY = "5d0c7a91e4b24f3c8a6e2b17f9d4c380"
