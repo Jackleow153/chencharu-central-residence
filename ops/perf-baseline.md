@@ -21,6 +21,7 @@ cache disabled, no network throttling (LCP is a floor, not a field value). KB = 
 
 ## Changes since the baseline
 - 21 Nov 2026 (Phase 1): project schema, FAQ schema, key facts table, related links. HTML grows about 1.1-1.3 KB compressed per page (home 4.8 -> 6.0 KB, price 3.9 -> 5.0 KB); site.css 3.9 -> 4.0 KB. About +3% of total page weight. The share image `assets/og.jpg` (88 KB) is fetched only by social and search previews, not by the pages.
+- 2 Dec 2026: `assets/site.css` is inlined by the build (no render-blocking stylesheet). HTML on disk is larger by the stylesheet; the separate CSS request is gone, so wire weight should stay in the same range. No page images yet.
 
 ## Limits for future changes
 - HTML of a key page: no more than about 10% above the post-Phase-1 size unless the extra is real content.
